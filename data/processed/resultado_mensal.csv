@@ -1,0 +1,1182 @@
+data,categoria,valor,descricao,filial,tipo,ano,mes,ano_mes
+2024-05-01 07:47:00,Folha de pagamento,104195,Folha de pagamento - #9830,MG,despesa,2024,5,2024-05
+2024-05-01 16:31:00,Energia,207861,Energia - #1771,MG,despesa,2024,5,2024-05
+2024-05-01 20:10:00,Fretes,190408,Fretes - #7916,MG,despesa,2024,5,2024-05
+2024-06-01 17:46:00,Embalagem,114241,Embalagem - #3677,MG,despesa,2024,6,2024-06
+2024-08-01 09:05:00,Aluguel,222261,Aluguel - #4814,MG,despesa,2024,8,2024-08
+2024-09-01 20:44:00,Contabilidade,16995,Contabilidade - #4598,MG,despesa,2024,9,2024-09
+2024-10-01 20:32:00,Fretes,215886,Fretes - #4258,MG,despesa,2024,10,2024-10
+2024-12-01 06:42:00,Folha de pagamento,248156,Folha de pagamento - #2169,MG,despesa,2024,12,2024-12
+2024-01-02 05:47:00,Devoluções e ressarcimento,220003,Devoluções e ressarcimento - #6442,MG,despesa,2024,1,2024-01
+2024-04-02 08:11:00,Manutenção predial,126645,Manutenção predial - #5349,MG,despesa,2024,4,2024-04
+2024-05-02 00:02:00,Companhia de mídia,109384,Companhia de mídia - #8784,MG,despesa,2024,5,2024-05
+2024-07-02 13:50:00,Folha de pagamento,205294,Folha de pagamento - #6279,MG,despesa,2024,7,2024-07
+2024-07-02 21:15:00,Compras de equipamentos,162147,Compras de equipamentos - #2684,MG,despesa,2024,7,2024-07
+2024-08-02 05:51:00,Materiais de Escritório,165833,Materiais de Escritório - #3900,MG,despesa,2024,8,2024-08
+2024-08-02 06:52:00,Fretes,124161,Fretes - #8541,MG,despesa,2024,8,2024-08
+2024-09-02 02:49:00,Energia,192808,Energia - #6753,MG,despesa,2024,9,2024-09
+2024-10-02 11:57:00,Folha de pagamento,202099,Folha de pagamento - #1653,MG,despesa,2024,10,2024-10
+2024-10-02 12:35:00,Embalagem,177278,Embalagem - #1006,MG,despesa,2024,10,2024-10
+2024-10-02 16:19:00,Expedição,122245,Expedição - #7691,MG,despesa,2024,10,2024-10
+2024-12-02 18:35:00,Aluguel,227485,Aluguel - #8041,MG,despesa,2024,12,2024-12
+2024-01-03 02:18:00,Contabilidade,167643,Contabilidade - #7625,MG,despesa,2024,1,2024-01
+2024-01-03 13:52:00,Embalagem,178192,Embalagem - #2729,MG,despesa,2024,1,2024-01
+2024-01-03 18:18:00,Folha de pagamento,117651,Folha de pagamento - #8843,MG,despesa,2024,1,2024-01
+2024-03-03 08:56:00,Fretes,80035,Fretes - #4995,MG,despesa,2024,3,2024-03
+2024-03-03 12:31:00,Folha de pagamento,201019,Folha de pagamento - #1878,MG,despesa,2024,3,2024-03
+2024-06-03 01:16:00,Sistemas,164789,Sistemas - #8827,MG,despesa,2024,6,2024-06
+2024-07-03 10:07:00,Folha de pagamento,173895,Folha de pagamento - #9779,MG,despesa,2024,7,2024-07
+2024-09-03 10:17:00,Folha de pagamento,163772,Folha de pagamento - #5526,MG,despesa,2024,9,2024-09
+2024-10-03 07:23:00,Fretes,201863,Fretes - #5952,MG,despesa,2024,10,2024-10
+2024-10-03 21:37:00,Expedição,176342,Expedição - #8753,MG,despesa,2024,10,2024-10
+2024-12-03 13:47:00,Água,99052,Água - #6419,MG,despesa,2024,12,2024-12
+2024-12-03 20:57:00,Sistemas,161488,Sistemas - #8532,MG,despesa,2024,12,2024-12
+2024-02-04 04:32:00,Internet,185265,Internet - #6439,MG,despesa,2024,2,2024-02
+2024-02-04 09:22:00,Folha de pagamento,110567,Folha de pagamento - #8056,MG,despesa,2024,2,2024-02
+2024-02-04 18:23:00,Companhia de mídia,18708,Companhia de mídia - #3153,MG,despesa,2024,2,2024-02
+2024-02-04 19:04:00,Fretes,160734,Fretes - #5708,MG,despesa,2024,2,2024-02
+2024-03-04 19:55:00,Folha de pagamento,178088,Folha de pagamento - #4945,MG,despesa,2024,3,2024-03
+2024-05-04 13:55:00,Aluguel,227574,Aluguel - #3529,MG,despesa,2024,5,2024-05
+2024-08-04 19:51:00,Serviços de terceiros,196897,Serviços de terceiros - #4588,MG,despesa,2024,8,2024-08
+2024-10-04 00:53:00,Manutenção de equipamento,206054,Manutenção de equipamento - #7484,MG,despesa,2024,10,2024-10
+2024-10-04 06:24:00,Contabilidade,215957,Contabilidade - #8916,MG,despesa,2024,10,2024-10
+2024-11-04 20:45:00,Energia,150784,Energia - #8994,MG,despesa,2024,11,2024-11
+2024-02-05 07:25:00,Expedição,166034,Expedição - #1897,MG,despesa,2024,2,2024-02
+2024-04-05 00:31:00,Folha de pagamento,146711,Folha de pagamento - #8055,MG,despesa,2024,4,2024-04
+2024-04-05 11:54:00,Folha de pagamento,130711,Folha de pagamento - #7022,MG,despesa,2024,4,2024-04
+2024-07-05 16:07:00,Sistemas,112639,Sistemas - #8043,MG,despesa,2024,7,2024-07
+2024-09-05 18:14:00,Folha de pagamento,193328,Folha de pagamento - #8030,MG,despesa,2024,9,2024-09
+2024-10-05 06:49:00,Aluguel,238539,Aluguel - #5186,MG,despesa,2024,10,2024-10
+2024-11-05 18:38:00,Folha de pagamento,254341,Folha de pagamento - #1861,MG,despesa,2024,11,2024-11
+2024-12-05 04:35:00,Serviços de terceiros,166784,Serviços de terceiros - #6400,MG,despesa,2024,12,2024-12
+2024-12-05 04:43:00,Expedição,113544,Expedição - #8770,MG,despesa,2024,12,2024-12
+2024-01-06 08:13:00,Compras de equipamentos,234227,Compras de equipamentos - #3449,MG,despesa,2024,1,2024-01
+2024-02-06 13:23:00,Expedição,197634,Expedição - #4891,MG,despesa,2024,2,2024-02
+2024-02-06 20:30:00,Devoluções e ressarcimento,196728,Devoluções e ressarcimento - #7081,MG,despesa,2024,2,2024-02
+2024-03-06 11:15:00,Energia,202136,Energia - #2698,MG,despesa,2024,3,2024-03
+2024-04-06 22:54:00,Água,233614,Água - #3042,MG,despesa,2024,4,2024-04
+2024-05-06 01:18:00,Companhia de mídia,93353,Companhia de mídia - #8740,MG,despesa,2024,5,2024-05
+2024-05-06 22:30:00,Expedição,137239,Expedição - #1086,MG,despesa,2024,5,2024-05
+2024-07-06 11:43:00,Compras de equipamentos,187768,Compras de equipamentos - #8218,MG,despesa,2024,7,2024-07
+2024-08-06 09:07:00,Serviços de terceiros,20629,Serviços de terceiros - #4906,MG,despesa,2024,8,2024-08
+2024-08-06 09:51:00,Folha de pagamento,174998,Folha de pagamento - #8684,MG,despesa,2024,8,2024-08
+2024-08-06 12:05:00,Segurança e Monitoramento,191839,Segurança e Monitoramento - #4678,MG,despesa,2024,8,2024-08
+2024-08-06 18:26:00,Embalagem,135265,Embalagem - #2402,MG,despesa,2024,8,2024-08
+2024-10-06 12:32:00,Contabilidade,14020,Contabilidade - #7859,MG,despesa,2024,10,2024-10
+2024-12-06 02:33:00,Alimentação,209606,Alimentação - #9312,MG,despesa,2024,12,2024-12
+2024-02-07 05:28:00,Aluguel,182289,Aluguel - #8933,MG,despesa,2024,2,2024-02
+2024-03-07 12:32:00,Segurança e Monitoramento,249831,Segurança e Monitoramento - #4944,MG,despesa,2024,3,2024-03
+2024-04-07 10:15:00,Segurança e Monitoramento,300308,Segurança e Monitoramento - #3007,MG,despesa,2024,4,2024-04
+2024-05-07 13:32:00,Serviços de terceiros,170728,Serviços de terceiros - #1907,MG,despesa,2024,5,2024-05
+2024-07-07 19:32:00,Serviços de terceiros,211968,Serviços de terceiros - #9193,MG,despesa,2024,7,2024-07
+2024-08-07 04:06:00,Folha de pagamento,138443,Folha de pagamento - #5754,MG,despesa,2024,8,2024-08
+2024-09-07 06:40:00,Fretes,246661,Fretes - #5496,MG,despesa,2024,9,2024-09
+2024-10-07 19:34:00,Folha de pagamento,14685,Folha de pagamento - #9234,MG,despesa,2024,10,2024-10
+2024-11-07 19:09:00,Contabilidade,222389,Contabilidade - #6231,MG,despesa,2024,11,2024-11
+2024-12-07 01:03:00,Folha de pagamento,20463,Folha de pagamento - #9108,MG,despesa,2024,12,2024-12
+2024-01-08 09:36:00,Devoluções e ressarcimento,16574,Devoluções e ressarcimento - #2758,MG,despesa,2024,1,2024-01
+2024-02-08 02:59:00,Alimentação,103768,Alimentação - #1519,MG,despesa,2024,2,2024-02
+2024-02-08 13:22:00,Vale Transporte,202596,Vale Transporte - #2044,MG,despesa,2024,2,2024-02
+2024-05-08 15:09:00,Folha de pagamento,107034,Folha de pagamento - #7121,MG,despesa,2024,5,2024-05
+2024-06-08 04:49:00,Folha de pagamento,198448,Folha de pagamento - #7887,MG,despesa,2024,6,2024-06
+2024-06-08 12:43:00,Contabilidade,197933,Contabilidade - #6095,MG,despesa,2024,6,2024-06
+2024-11-08 09:29:00,Materiais de Escritório,87358,Materiais de Escritório - #9901,MG,despesa,2024,11,2024-11
+2024-11-08 16:28:00,Folha de pagamento,92307,Folha de pagamento - #4365,MG,despesa,2024,11,2024-11
+2024-12-08 03:11:00,Embalagem,213832,Embalagem - #7439,MG,despesa,2024,12,2024-12
+2024-12-08 22:15:00,Folha de pagamento,205515,Folha de pagamento - #2936,MG,despesa,2024,12,2024-12
+2024-01-09 00:34:00,Expedição,165335,Expedição - #7739,MG,despesa,2024,1,2024-01
+2024-04-09 16:09:00,Folha de pagamento,211186,Folha de pagamento - #4144,MG,despesa,2024,4,2024-04
+2024-05-09 00:13:00,Aluguel,148839,Aluguel - #8471,MG,despesa,2024,5,2024-05
+2024-05-09 12:45:00,Aluguel,211456,Aluguel - #3527,MG,despesa,2024,5,2024-05
+2024-07-09 18:09:00,Aluguel,204731,Aluguel - #7525,MG,despesa,2024,7,2024-07
+2024-08-09 06:57:00,Materiais de Escritório,95574,Materiais de Escritório - #8790,MG,despesa,2024,8,2024-08
+2024-09-09 11:17:00,Embalagem,142726,Embalagem - #7502,MG,despesa,2024,9,2024-09
+2024-09-09 14:31:00,Aluguel,178462,Aluguel - #6829,MG,despesa,2024,9,2024-09
+2024-10-09 05:36:00,Materiais de Escritório,138842,Materiais de Escritório - #7375,MG,despesa,2024,10,2024-10
+2024-11-09 18:54:00,Embalagem,208025,Embalagem - #9653,MG,despesa,2024,11,2024-11
+2024-03-10 18:01:00,Internet,267672,Internet - #4613,MG,despesa,2024,3,2024-03
+2024-04-10 08:42:00,Folha de pagamento,191756,Folha de pagamento - #9019,MG,despesa,2024,4,2024-04
+2024-04-10 18:07:00,Água,127119,Água - #9898,MG,despesa,2024,4,2024-04
+2024-05-10 05:20:00,Internet,161963,Internet - #8389,MG,despesa,2024,5,2024-05
+2024-08-10 06:51:00,Serviços de terceiros,184452,Serviços de terceiros - #6744,MG,despesa,2024,8,2024-08
+2024-08-10 12:40:00,Eventos,268356,Eventos - #4053,MG,despesa,2024,8,2024-08
+2024-09-10 07:34:00,Folha de pagamento,122731,Folha de pagamento - #3755,MG,despesa,2024,9,2024-09
+2024-11-10 03:15:00,Expedição,169875,Expedição - #2916,MG,despesa,2024,11,2024-11
+2024-12-10 02:28:00,Contabilidade,185608,Contabilidade - #2923,MG,despesa,2024,12,2024-12
+2024-12-10 11:54:00,Embalagem,201429,Embalagem - #3826,MG,despesa,2024,12,2024-12
+2024-12-10 17:52:00,Fretes,156293,Fretes - #1681,MG,despesa,2024,12,2024-12
+2024-02-11 05:14:00,Expedição,204923,Expedição - #9450,MG,despesa,2024,2,2024-02
+2024-02-11 07:31:00,Folha de pagamento,14806,Folha de pagamento - #2847,MG,despesa,2024,2,2024-02
+2024-03-11 00:16:00,Aluguel,204422,Aluguel - #1652,MG,despesa,2024,3,2024-03
+2024-03-11 08:45:00,Folha de pagamento,24641,Folha de pagamento - #2262,MG,despesa,2024,3,2024-03
+2024-03-11 18:23:00,Folha de pagamento,139586,Folha de pagamento - #9225,MG,despesa,2024,3,2024-03
+2024-04-11 00:21:00,Serviços de terceiros,134557,Serviços de terceiros - #8034,MG,despesa,2024,4,2024-04
+2024-05-11 08:05:00,Alimentação,191533,Alimentação - #2294,MG,despesa,2024,5,2024-05
+2024-05-11 22:00:00,Aluguel,250246,Aluguel - #9133,MG,despesa,2024,5,2024-05
+2024-05-11 23:49:00,Folha de pagamento,171625,Folha de pagamento - #5403,MG,despesa,2024,5,2024-05
+2024-07-11 04:34:00,Segurança e Monitoramento,199276,Segurança e Monitoramento - #7401,MG,despesa,2024,7,2024-07
+2024-08-11 13:58:00,Folha de pagamento,229037,Folha de pagamento - #6241,MG,despesa,2024,8,2024-08
+2024-09-11 03:57:00,Energia,119066,Energia - #2889,MG,despesa,2024,9,2024-09
+2024-10-11 10:05:00,Serviços de terceiros,197739,Serviços de terceiros - #8483,MG,despesa,2024,10,2024-10
+2024-10-11 22:01:00,Expedição,11578,Expedição - #5942,MG,despesa,2024,10,2024-10
+2024-01-12 10:38:00,Folha de pagamento,149013,Folha de pagamento - #1480,MG,despesa,2024,1,2024-01
+2024-03-12 01:14:00,Internet,196739,Internet - #4584,MG,despesa,2024,3,2024-03
+2024-05-12 10:47:00,Manutenção predial,210205,Manutenção predial - #4899,MG,despesa,2024,5,2024-05
+2024-05-12 18:45:00,Aluguel,215727,Aluguel - #3320,MG,despesa,2024,5,2024-05
+2024-08-12 08:34:00,Folha de pagamento,314334,Folha de pagamento - #1916,MG,despesa,2024,8,2024-08
+2024-09-12 06:15:00,Contabilidade,175126,Contabilidade - #2110,MG,despesa,2024,9,2024-09
+2024-11-12 04:10:00,Folha de pagamento,250987,Folha de pagamento - #8157,MG,despesa,2024,11,2024-11
+2024-11-12 05:40:00,Folha de pagamento,256282,Folha de pagamento - #2453,MG,despesa,2024,11,2024-11
+2024-11-12 22:11:00,Companhia de mídia,180454,Companhia de mídia - #6301,MG,despesa,2024,11,2024-11
+2024-12-12 18:32:00,Serviços de terceiros,290566,Serviços de terceiros - #7363,MG,despesa,2024,12,2024-12
+2024-12-12 18:36:00,Expedição,202676,Expedição - #4084,MG,despesa,2024,12,2024-12
+2025-01-01 05:12:00,Devoluções e ressarcimento,260565,Devoluções e ressarcimento - #4288,MG,despesa,2025,1,2025-01
+2025-04-01 15:04:00,Folha de pagamento,166912,Folha de pagamento - #5529,MG,despesa,2025,4,2025-04
+2025-08-01 01:29:00,Fretes,245195,Fretes - #6904,MG,despesa,2025,8,2025-08
+2025-09-01 11:52:00,Expedição,216284,Expedição - #9275,MG,despesa,2025,9,2025-09
+2025-09-01 12:09:00,Aluguel,253605,Aluguel - #7581,MG,despesa,2025,9,2025-09
+2025-09-01 13:25:00,Manutenção de equipamento,213796,Manutenção de equipamento - #1578,MG,despesa,2025,9,2025-09
+2025-12-01 11:10:00,Embalagem,179392,Embalagem - #5237,MG,despesa,2025,12,2025-12
+2025-01-02 00:42:00,Folha de pagamento,253599,Folha de pagamento - #2809,MG,despesa,2025,1,2025-01
+2025-01-02 02:50:00,Água,122635,Água - #5990,MG,despesa,2025,1,2025-01
+2025-01-02 03:25:00,Serviços de terceiros,123272,Serviços de terceiros - #1587,MG,despesa,2025,1,2025-01
+2025-02-02 00:54:00,Fretes,215302,Fretes - #3793,MG,despesa,2025,2,2025-02
+2025-02-02 16:14:00,Materiais de Limpeza,245717,Materiais de Limpeza - #7203,MG,despesa,2025,2,2025-02
+2025-03-02 15:20:00,Fretes,126609,Fretes - #6421,MG,despesa,2025,3,2025-03
+2025-06-02 16:54:00,Aluguel,20707,Aluguel - #9123,MG,despesa,2025,6,2025-06
+2025-07-02 11:45:00,Fretes,214783,Fretes - #5839,MG,despesa,2025,7,2025-07
+2025-07-02 19:12:00,Folha de pagamento,166014,Folha de pagamento - #5308,MG,despesa,2025,7,2025-07
+2025-08-02 02:29:00,Energia,12107,Energia - #8341,MG,despesa,2025,8,2025-08
+2025-08-02 15:22:00,Expedição,216834,Expedição - #7305,MG,despesa,2025,8,2025-08
+2025-09-02 12:44:00,Eventos,174633,Eventos - #8835,MG,despesa,2025,9,2025-09
+2025-09-02 20:20:00,Aluguel,211308,Aluguel - #9598,MG,despesa,2025,9,2025-09
+2025-10-02 08:29:00,Contabilidade,111396,Contabilidade - #2635,MG,despesa,2025,10,2025-10
+2025-11-02 05:07:00,Energia,221517,Energia - #7557,MG,despesa,2025,11,2025-11
+2025-11-02 13:47:00,Companhia de mídia,216746,Companhia de mídia - #2556,MG,despesa,2025,11,2025-11
+2025-01-03 12:43:00,Sistemas,220052,Sistemas - #9762,MG,despesa,2025,1,2025-01
+2025-03-03 06:42:00,Aluguel,181701,Aluguel - #4492,MG,despesa,2025,3,2025-03
+2025-03-03 11:59:00,Expedição,188831,Expedição - #2738,MG,despesa,2025,3,2025-03
+2025-04-03 05:49:00,Aluguel,18215,Aluguel - #9736,MG,despesa,2025,4,2025-04
+2025-04-03 12:02:00,Serviços de terceiros,93038,Serviços de terceiros - #5572,MG,despesa,2025,4,2025-04
+2025-05-03 05:37:00,Água,194549,Água - #5178,MG,despesa,2025,5,2025-05
+2025-06-03 21:04:00,Folha de pagamento,104898,Folha de pagamento - #3847,MG,despesa,2025,6,2025-06
+2025-07-03 21:21:00,Folha de pagamento,179255,Folha de pagamento - #6911,MG,despesa,2025,7,2025-07
+2025-08-03 20:45:00,Sistemas,22254,Sistemas - #7025,MG,despesa,2025,8,2025-08
+2025-10-03 20:12:00,Internet,196302,Internet - #9419,MG,despesa,2025,10,2025-10
+2025-11-03 19:03:00,Folha de pagamento,160373,Folha de pagamento - #5934,MG,despesa,2025,11,2025-11
+2025-12-03 14:15:00,Folha de pagamento,115843,Folha de pagamento - #4994,MG,despesa,2025,12,2025-12
+2025-12-03 16:51:00,Fretes,156122,Fretes - #8300,MG,despesa,2025,12,2025-12
+2025-02-04 04:36:00,Aluguel,104886,Aluguel - #3639,MG,despesa,2025,2,2025-02
+2025-04-04 00:12:00,Energia,188086,Energia - #9263,MG,despesa,2025,4,2025-04
+2025-04-04 02:30:00,Segurança e Monitoramento,115219,Segurança e Monitoramento - #3135,MG,despesa,2025,4,2025-04
+2025-04-04 04:27:00,Sistemas,97151,Sistemas - #5155,MG,despesa,2025,4,2025-04
+2025-06-04 05:23:00,Folha de pagamento,177406,Folha de pagamento - #2938,MG,despesa,2025,6,2025-06
+2025-08-04 02:32:00,Sistemas,218532,Sistemas - #5600,MG,despesa,2025,8,2025-08
+2025-08-04 16:25:00,Materiais de Limpeza,115891,Materiais de Limpeza - #6653,MG,despesa,2025,8,2025-08
+2025-09-04 05:33:00,Aluguel,161056,Aluguel - #1305,MG,despesa,2025,9,2025-09
+2025-09-04 15:49:00,Sistemas,209697,Sistemas - #2373,MG,despesa,2025,9,2025-09
+2025-12-04 01:44:00,Alimentação,154435,Alimentação - #8028,MG,despesa,2025,12,2025-12
+2025-03-05 02:10:00,Fretes,140112,Fretes - #4739,MG,despesa,2025,3,2025-03
+2025-04-05 10:23:00,Energia,139779,Energia - #5254,MG,despesa,2025,4,2025-04
+2025-05-05 01:33:00,Serviços de terceiros,163915,Serviços de terceiros - #7933,MG,despesa,2025,5,2025-05
+2025-09-05 07:17:00,Folha de pagamento,143655,Folha de pagamento - #6621,MG,despesa,2025,9,2025-09
+2025-11-05 15:19:00,Alimentação,132528,Alimentação - #1781,MG,despesa,2025,11,2025-11
+2025-12-05 17:35:00,Folha de pagamento,217947,Folha de pagamento - #5222,MG,despesa,2025,12,2025-12
+2025-02-06 06:06:00,Folha de pagamento,23883,Folha de pagamento - #4139,MG,despesa,2025,2,2025-02
+2025-02-06 23:59:00,Embalagem,190472,Embalagem - #9534,MG,despesa,2025,2,2025-02
+2025-03-06 06:33:00,Fretes,275562,Fretes - #2658,MG,despesa,2025,3,2025-03
+2025-03-06 21:39:00,Folha de pagamento,242349,Folha de pagamento - #1983,MG,despesa,2025,3,2025-03
+2025-05-06 08:57:00,Energia,114264,Energia - #8951,MG,despesa,2025,5,2025-05
+2025-05-06 11:49:00,Expedição,185265,Expedição - #5075,MG,despesa,2025,5,2025-05
+2025-05-06 14:18:00,Aluguel,137978,Aluguel - #5314,MG,despesa,2025,5,2025-05
+2025-06-06 00:39:00,Energia,246847,Energia - #6965,MG,despesa,2025,6,2025-06
+2025-06-06 17:22:00,Folha de pagamento,116937,Folha de pagamento - #8674,MG,despesa,2025,6,2025-06
+2025-07-06 16:43:00,Companhia de mídia,125746,Companhia de mídia - #3525,MG,despesa,2025,7,2025-07
+2025-08-06 10:35:00,Folha de pagamento,251427,Folha de pagamento - #6690,MG,despesa,2025,8,2025-08
+2025-08-06 10:46:00,Serviços de terceiros,248763,Serviços de terceiros - #9830,MG,despesa,2025,8,2025-08
+2025-09-06 16:02:00,Fretes,195272,Fretes - #2153,MG,despesa,2025,9,2025-09
+2025-11-06 00:10:00,Embalagem,243749,Embalagem - #5523,MG,despesa,2025,11,2025-11
+2025-11-06 13:41:00,Embalagem,238294,Embalagem - #2809,MG,despesa,2025,11,2025-11
+2025-05-07 06:41:00,Contabilidade,114745,Contabilidade - #9869,MG,despesa,2025,5,2025-05
+2025-06-07 01:18:00,Aluguel,228597,Aluguel - #5444,MG,despesa,2025,6,2025-06
+2025-07-07 03:08:00,Folha de pagamento,103865,Folha de pagamento - #1429,MG,despesa,2025,7,2025-07
+2025-07-07 04:19:00,Expedição,211612,Expedição - #9582,MG,despesa,2025,7,2025-07
+2025-07-07 23:34:00,Aluguel,16626,Aluguel - #4339,MG,despesa,2025,7,2025-07
+2025-10-07 10:31:00,Materiais de Escritório,202335,Materiais de Escritório - #3572,MG,despesa,2025,10,2025-10
+2025-01-08 03:01:00,Materiais de Limpeza,20757,Materiais de Limpeza - #2932,MG,despesa,2025,1,2025-01
+2025-01-08 15:57:00,Sistemas,317517,Sistemas - #3524,MG,despesa,2025,1,2025-01
+2025-04-08 09:45:00,Folha de pagamento,239727,Folha de pagamento - #6152,MG,despesa,2025,4,2025-04
+2025-04-08 18:46:00,Embalagem,240663,Embalagem - #9666,MG,despesa,2025,4,2025-04
+2025-05-08 03:44:00,Folha de pagamento,218879,Folha de pagamento - #5496,MG,despesa,2025,5,2025-05
+2025-05-08 08:53:00,Aluguel,125998,Aluguel - #6556,MG,despesa,2025,5,2025-05
+2025-06-08 19:14:00,Internet,209933,Internet - #5759,MG,despesa,2025,6,2025-06
+2025-07-08 19:26:00,Serviços de terceiros,239315,Serviços de terceiros - #1745,MG,despesa,2025,7,2025-07
+2025-09-08 02:19:00,Expedição,295288,Expedição - #9301,MG,despesa,2025,9,2025-09
+2025-09-08 13:05:00,Expedição,185503,Expedição - #4893,MG,despesa,2025,9,2025-09
+2025-10-08 10:23:00,Aluguel,121968,Aluguel - #7208,MG,despesa,2025,10,2025-10
+2025-10-08 19:42:00,Folha de pagamento,12024,Folha de pagamento - #3906,MG,despesa,2025,10,2025-10
+2025-12-08 01:49:00,Folha de pagamento,14123,Folha de pagamento - #2517,MG,despesa,2025,12,2025-12
+2025-01-09 04:46:00,Aluguel,142184,Aluguel - #8974,MG,despesa,2025,1,2025-01
+2025-01-09 22:35:00,Materiais de Limpeza,24043,Materiais de Limpeza - #6885,MG,despesa,2025,1,2025-01
+2025-05-09 02:08:00,Expedição,214702,Expedição - #7813,MG,despesa,2025,5,2025-05
+2025-08-09 05:27:00,Energia,199665,Energia - #1121,MG,despesa,2025,8,2025-08
+2025-10-09 00:15:00,Folha de pagamento,202519,Folha de pagamento - #7459,MG,despesa,2025,10,2025-10
+2024-02-01 02:19:00,Companhia de mídia,153814,Companhia de mídia - #3317,RJ,despesa,2024,2,2024-02
+2024-04-01 12:08:00,Serviços de terceiros,245795,Serviços de terceiros - #3187,RJ,despesa,2024,4,2024-04
+2024-06-01 09:56:00,Folha de pagamento,156017,Folha de pagamento - #9586,RJ,despesa,2024,6,2024-06
+2024-07-01 05:19:00,Expedição,256826,Expedição - #2316,RJ,despesa,2024,7,2024-07
+2024-11-01 09:52:00,Energia,207762,Energia - #7956,RJ,despesa,2024,11,2024-11
+2024-06-02 23:25:00,Folha de pagamento,137256,Folha de pagamento - #7693,RJ,despesa,2024,6,2024-06
+2024-07-02 06:07:00,Aluguel,273791,Aluguel - #5740,RJ,despesa,2024,7,2024-07
+2024-07-02 13:57:00,Folha de pagamento,248211,Folha de pagamento - #5569,RJ,despesa,2024,7,2024-07
+2024-08-02 05:36:00,Folha de pagamento,16527,Folha de pagamento - #8731,RJ,despesa,2024,8,2024-08
+2024-10-02 02:57:00,Folha de pagamento,292363,Folha de pagamento - #4391,RJ,despesa,2024,10,2024-10
+2024-10-02 10:28:00,Energia,337393,Energia - #8657,RJ,despesa,2024,10,2024-10
+2024-11-02 14:41:00,Alimentação,166212,Alimentação - #2610,RJ,despesa,2024,11,2024-11
+2024-12-02 00:47:00,Expedição,187197,Expedição - #7378,RJ,despesa,2024,12,2024-12
+2024-12-02 02:13:00,Vale Transporte,247694,Vale Transporte - #9676,RJ,despesa,2024,12,2024-12
+2024-12-02 20:06:00,Folha de pagamento,172452,Folha de pagamento - #6206,RJ,despesa,2024,12,2024-12
+2024-02-03 06:14:00,Alimentação,157651,Alimentação - #8819,RJ,despesa,2024,2,2024-02
+2024-04-03 14:05:00,Folha de pagamento,263548,Folha de pagamento - #4234,RJ,despesa,2024,4,2024-04
+2024-06-03 10:33:00,Embalagem,177772,Embalagem - #7830,RJ,despesa,2024,6,2024-06
+2024-07-03 18:43:00,Materiais de Escritório,190964,Materiais de Escritório - #6304,RJ,despesa,2024,7,2024-07
+2024-08-03 07:16:00,Vale Transporte,117473,Vale Transporte - #3993,RJ,despesa,2024,8,2024-08
+2024-09-03 07:59:00,Serviços de terceiros,127603,Serviços de terceiros - #8732,RJ,despesa,2024,9,2024-09
+2024-09-03 13:38:00,Manutenção de equipamento,202598,Manutenção de equipamento - #9070,RJ,despesa,2024,9,2024-09
+2024-10-03 08:55:00,Manutenção predial,288084,Manutenção predial - #5079,RJ,despesa,2024,10,2024-10
+2024-11-03 16:30:00,Embalagem,289308,Embalagem - #5649,RJ,despesa,2024,11,2024-11
+2024-12-03 23:20:00,Folha de pagamento,217024,Folha de pagamento - #6046,RJ,despesa,2024,12,2024-12
+2024-01-04 00:21:00,Embalagem,284378,Embalagem - #8708,RJ,despesa,2024,1,2024-01
+2024-01-04 04:56:00,Serviços de terceiros,275261,Serviços de terceiros - #8203,RJ,despesa,2024,1,2024-01
+2024-01-04 08:46:00,Devoluções e ressarcimento,247028,Devoluções e ressarcimento - #6296,RJ,despesa,2024,1,2024-01
+2024-01-04 11:57:00,Folha de pagamento,156245,Folha de pagamento - #2509,RJ,despesa,2024,1,2024-01
+2024-03-04 03:30:00,Sistemas,151485,Sistemas - #7800,RJ,despesa,2024,3,2024-03
+2024-05-04 04:44:00,Folha de pagamento,205011,Folha de pagamento - #1638,RJ,despesa,2024,5,2024-05
+2024-05-04 23:51:00,Materiais de Escritório,227627,Materiais de Escritório - #3975,RJ,despesa,2024,5,2024-05
+2024-07-04 02:51:00,Sistemas,119948,Sistemas - #6895,RJ,despesa,2024,7,2024-07
+2024-09-04 07:59:00,Sistemas,250526,Sistemas - #4559,RJ,despesa,2024,9,2024-09
+2024-10-04 02:27:00,Energia,166461,Energia - #5926,RJ,despesa,2024,10,2024-10
+2024-10-04 12:40:00,Segurança e Monitoramento,286911,Segurança e Monitoramento - #5344,RJ,despesa,2024,10,2024-10
+2024-01-05 06:36:00,Expedição,333411,Expedição - #1395,RJ,despesa,2024,1,2024-01
+2024-02-05 10:29:00,Contabilidade,295282,Contabilidade - #5311,RJ,despesa,2024,2,2024-02
+2024-06-05 06:35:00,Serviços de terceiros,234835,Serviços de terceiros - #9966,RJ,despesa,2024,6,2024-06
+2024-08-05 16:06:00,Serviços de terceiros,364491,Serviços de terceiros - #6940,RJ,despesa,2024,8,2024-08
+2024-09-05 04:57:00,Eventos,369447,Eventos - #3022,RJ,despesa,2024,9,2024-09
+2024-09-05 10:00:00,Folha de pagamento,212441,Folha de pagamento - #2921,RJ,despesa,2024,9,2024-09
+2024-11-05 03:18:00,Embalagem,367516,Embalagem - #7752,RJ,despesa,2024,11,2024-11
+2024-01-06 15:06:00,Aluguel,159734,Aluguel - #8931,RJ,despesa,2024,1,2024-01
+2024-02-06 21:23:00,Manutenção de equipamento,407334,Manutenção de equipamento - #3760,RJ,despesa,2024,2,2024-02
+2024-03-06 21:41:00,Fretes,195916,Fretes - #9639,RJ,despesa,2024,3,2024-03
+2024-04-06 11:43:00,Materiais de Escritório,276964,Materiais de Escritório - #9494,RJ,despesa,2024,4,2024-04
+2024-04-06 15:12:00,Folha de pagamento,299678,Folha de pagamento - #3543,RJ,despesa,2024,4,2024-04
+2024-04-06 16:16:00,Contabilidade,307933,Contabilidade - #1997,RJ,despesa,2024,4,2024-04
+2024-07-06 20:39:00,Eventos,287151,Eventos - #3978,RJ,despesa,2024,7,2024-07
+2024-10-06 10:08:00,Embalagem,337303,Embalagem - #4244,RJ,despesa,2024,10,2024-10
+2024-10-06 11:11:00,Folha de pagamento,337483,Folha de pagamento - #8051,RJ,despesa,2024,10,2024-10
+2024-12-06 03:55:00,Alimentação,34333,Alimentação - #3534,RJ,despesa,2024,12,2024-12
+2024-12-06 04:15:00,Folha de pagamento,30796,Folha de pagamento - #9040,RJ,despesa,2024,12,2024-12
+2024-12-06 20:40:00,Folha de pagamento,347187,Folha de pagamento - #6565,RJ,despesa,2024,12,2024-12
+2024-01-07 12:00:00,Expedição,280072,Expedição - #1957,RJ,despesa,2024,1,2024-01
+2024-02-07 18:34:00,Serviços de terceiros,32294,Serviços de terceiros - #1324,RJ,despesa,2024,2,2024-02
+2024-05-07 15:06:00,Folha de pagamento,335656,Folha de pagamento - #8410,RJ,despesa,2024,5,2024-05
+2024-08-07 19:33:00,Aluguel,367601,Aluguel - #3639,RJ,despesa,2024,8,2024-08
+2024-10-07 04:02:00,Sistemas,315332,Sistemas - #7723,RJ,despesa,2024,10,2024-10
+2024-10-07 20:46:00,Folha de pagamento,218647,Folha de pagamento - #7364,RJ,despesa,2024,10,2024-10
+2024-11-07 11:02:00,Expedição,327883,Expedição - #2700,RJ,despesa,2024,11,2024-11
+2024-03-08 06:11:00,Expedição,162682,Expedição - #6265,RJ,despesa,2024,3,2024-03
+2024-03-08 15:22:00,Aluguel,22193,Aluguel - #1989,RJ,despesa,2024,3,2024-03
+2024-06-08 01:44:00,Folha de pagamento,139865,Folha de pagamento - #7713,RJ,despesa,2024,6,2024-06
+2024-06-08 06:06:00,Embalagem,335464,Embalagem - #7410,RJ,despesa,2024,6,2024-06
+2024-07-08 23:59:00,Expedição,197599,Expedição - #4040,RJ,despesa,2024,7,2024-07
+2024-08-08 05:25:00,Serviços de terceiros,321649,Serviços de terceiros - #5861,RJ,despesa,2024,8,2024-08
+2024-09-08 10:12:00,Internet,241852,Internet - #9148,RJ,despesa,2024,9,2024-09
+2024-10-08 15:20:00,Energia,138998,Energia - #4117,RJ,despesa,2024,10,2024-10
+2024-10-08 17:17:00,Energia,335932,Energia - #4112,RJ,despesa,2024,10,2024-10
+2024-11-08 14:22:00,Expedição,333718,Expedição - #8871,RJ,despesa,2024,11,2024-11
+2024-12-08 23:15:00,Folha de pagamento,161206,Folha de pagamento - #1114,RJ,despesa,2024,12,2024-12
+2024-01-09 09:00:00,Folha de pagamento,247118,Folha de pagamento - #3964,RJ,despesa,2024,1,2024-01
+2024-02-09 07:48:00,Internet,167142,Internet - #3500,RJ,despesa,2024,2,2024-02
+2024-02-09 20:40:00,Energia,296013,Energia - #5134,RJ,despesa,2024,2,2024-02
+2024-03-09 06:28:00,Água,147013,Água - #2888,RJ,despesa,2024,3,2024-03
+2024-04-09 00:54:00,Aluguel,172016,Aluguel - #1819,RJ,despesa,2024,4,2024-04
+2024-04-09 01:24:00,Folha de pagamento,144074,Folha de pagamento - #2748,RJ,despesa,2024,4,2024-04
+2024-05-09 16:20:00,Manutenção predial,322634,Manutenção predial - #7349,RJ,despesa,2024,5,2024-05
+2024-06-09 03:03:00,Expedição,155899,Expedição - #4527,RJ,despesa,2024,6,2024-06
+2024-07-09 15:46:00,Fretes,344073,Fretes - #6363,RJ,despesa,2024,7,2024-07
+2024-09-09 00:19:00,Fretes,296056,Fretes - #7249,RJ,despesa,2024,9,2024-09
+2024-09-09 10:12:00,Serviços de terceiros,28023,Serviços de terceiros - #5265,RJ,despesa,2024,9,2024-09
+2024-11-09 02:31:00,Aluguel,207939,Aluguel - #9931,RJ,despesa,2024,11,2024-11
+2024-12-09 16:24:00,Folha de pagamento,306574,Folha de pagamento - #4302,RJ,despesa,2024,12,2024-12
+2024-01-10 00:01:00,Companhia de mídia,341185,Companhia de mídia - #2983,RJ,despesa,2024,1,2024-01
+2024-02-10 09:11:00,Serviços de terceiros,17402,Serviços de terceiros - #6571,RJ,despesa,2024,2,2024-02
+2024-03-10 08:56:00,Aluguel,280763,Aluguel - #6859,RJ,despesa,2024,3,2024-03
+2024-04-10 13:22:00,Contabilidade,22754,Contabilidade - #7602,RJ,despesa,2024,4,2024-04
+2024-06-10 01:18:00,Folha de pagamento,147662,Folha de pagamento - #6429,RJ,despesa,2024,6,2024-06
+2024-06-10 14:17:00,Aluguel,352648,Aluguel - #7359,RJ,despesa,2024,6,2024-06
+2024-08-10 00:24:00,Internet,271554,Internet - #3893,RJ,despesa,2024,8,2024-08
+2024-09-10 13:35:00,Internet,350407,Internet - #7918,RJ,despesa,2024,9,2024-09
+2024-10-10 17:49:00,Aluguel,173682,Aluguel - #8392,RJ,despesa,2024,10,2024-10
+2024-12-10 00:16:00,Segurança e Monitoramento,27613,Segurança e Monitoramento - #8759,RJ,despesa,2024,12,2024-12
+2024-12-10 20:34:00,Compras de equipamentos,247364,Compras de equipamentos - #7858,RJ,despesa,2024,12,2024-12
+2024-03-11 08:06:00,Aluguel,263099,Aluguel - #9769,RJ,despesa,2024,3,2024-03
+2024-03-11 18:47:00,Manutenção predial,390258,Manutenção predial - #5419,RJ,despesa,2024,3,2024-03
+2024-04-11 02:26:00,Folha de pagamento,369359,Folha de pagamento - #8276,RJ,despesa,2024,4,2024-04
+2024-04-11 03:15:00,Companhia de mídia,394578,Companhia de mídia - #7658,RJ,despesa,2024,4,2024-04
+2024-04-11 11:48:00,Folha de pagamento,222818,Folha de pagamento - #1892,RJ,despesa,2024,4,2024-04
+2024-05-11 08:38:00,Alimentação,232947,Alimentação - #5137,RJ,despesa,2024,5,2024-05
+2024-06-11 12:13:00,Serviços de terceiros,341341,Serviços de terceiros - #1285,RJ,despesa,2024,6,2024-06
+2024-07-11 08:03:00,Vale Transporte,222655,Vale Transporte - #9020,RJ,despesa,2024,7,2024-07
+2024-08-11 19:38:00,Folha de pagamento,357277,Folha de pagamento - #5370,RJ,despesa,2024,8,2024-08
+2024-08-11 22:18:00,Energia,250848,Energia - #4782,RJ,despesa,2024,8,2024-08
+2024-09-11 03:00:00,Materiais de Escritório,222289,Materiais de Escritório - #6054,RJ,despesa,2024,9,2024-09
+2024-12-11 07:09:00,Materiais de Escritório,221835,Materiais de Escritório - #6189,RJ,despesa,2024,12,2024-12
+2024-01-12 13:30:00,Folha de pagamento,430514,Folha de pagamento - #6376,RJ,despesa,2024,1,2024-01
+2024-02-12 11:29:00,Folha de pagamento,430552,Folha de pagamento - #7333,RJ,despesa,2024,2,2024-02
+2024-02-12 21:49:00,Serviços de terceiros,308713,Serviços de terceiros - #9289,RJ,despesa,2024,2,2024-02
+2024-04-12 04:47:00,Folha de pagamento,351997,Folha de pagamento - #5417,RJ,despesa,2024,4,2024-04
+2024-07-12 00:04:00,Manutenção de equipamento,254852,Manutenção de equipamento - #1613,RJ,despesa,2024,7,2024-07
+2024-07-12 13:36:00,Manutenção predial,310666,Manutenção predial - #7841,RJ,despesa,2024,7,2024-07
+2024-08-12 01:02:00,Folha de pagamento,311407,Folha de pagamento - #1198,RJ,despesa,2024,8,2024-08
+2024-08-12 14:16:00,Aluguel,304384,Aluguel - #7541,RJ,despesa,2024,8,2024-08
+2024-09-12 18:35:00,Eventos,238409,Eventos - #6416,RJ,despesa,2024,9,2024-09
+2024-10-12 08:06:00,Manutenção predial,287803,Manutenção predial - #3424,RJ,despesa,2024,10,2024-10
+2024-10-12 15:46:00,Manutenção predial,398557,Manutenção predial - #1840,RJ,despesa,2024,10,2024-10
+2024-11-12 06:19:00,Aluguel,321532,Aluguel - #9302,RJ,despesa,2024,11,2024-11
+2024-11-12 09:23:00,Folha de pagamento,257465,Folha de pagamento - #9470,RJ,despesa,2024,11,2024-11
+2024-11-12 16:09:00,Embalagem,467519,Embalagem - #9520,RJ,despesa,2024,11,2024-11
+2024-11-12 19:46:00,Companhia de mídia,395169,Companhia de mídia - #8682,RJ,despesa,2024,11,2024-11
+2025-01-01 16:14:00,Energia,122612,Energia - #4633,RJ,despesa,2025,1,2025-01
+2025-01-01 16:55:00,Manutenção predial,128844,Manutenção predial - #6016,RJ,despesa,2025,1,2025-01
+2025-03-01 08:11:00,Manutenção predial,179306,Manutenção predial - #8393,RJ,despesa,2025,3,2025-03
+2025-03-01 08:34:00,Aluguel,153109,Aluguel - #9954,RJ,despesa,2025,3,2025-03
+2025-05-01 03:54:00,Aluguel,141776,Aluguel - #1054,RJ,despesa,2025,5,2025-05
+2025-07-01 00:43:00,Água,152156,Água - #2305,RJ,despesa,2025,7,2025-07
+2025-08-01 15:01:00,Folha de pagamento,212327,Folha de pagamento - #3127,RJ,despesa,2025,8,2025-08
+2025-11-01 00:26:00,Aluguel,229747,Aluguel - #2028,RJ,despesa,2025,11,2025-11
+2025-11-01 04:02:00,Internet,265089,Internet - #3299,RJ,despesa,2025,11,2025-11
+2025-12-01 03:48:00,Expedição,253245,Expedição - #5731,RJ,despesa,2025,12,2025-12
+2025-01-02 15:13:00,Embalagem,226191,Embalagem - #3075,RJ,despesa,2025,1,2025-01
+2025-03-02 10:10:00,Companhia de mídia,283468,Companhia de mídia - #2701,RJ,despesa,2025,3,2025-03
+2025-04-02 12:37:00,Aluguel,176438,Aluguel - #5144,RJ,despesa,2025,4,2025-04
+2025-04-02 22:26:00,Embalagem,253777,Embalagem - #9153,RJ,despesa,2025,4,2025-04
+2025-05-02 00:49:00,Sistemas,22457,Sistemas - #8961,RJ,despesa,2025,5,2025-05
+2025-05-02 09:17:00,Devoluções e ressarcimento,13900,Devoluções e ressarcimento - #7982,RJ,despesa,2025,5,2025-05
+2025-06-02 01:50:00,Sistemas,304612,Sistemas - #1976,RJ,despesa,2025,6,2025-06
+2025-07-02 08:07:00,Folha de pagamento,265934,Folha de pagamento - #1046,RJ,despesa,2025,7,2025-07
+2025-07-02 20:09:00,Sistemas,170901,Sistemas - #7376,RJ,despesa,2025,7,2025-07
+2025-08-02 01:27:00,Internet,27759,Internet - #7364,RJ,despesa,2025,8,2025-08
+2025-08-02 04:45:00,Materiais de Limpeza,176505,Materiais de Limpeza - #4782,RJ,despesa,2025,8,2025-08
+2025-09-02 13:03:00,Internet,131511,Internet - #1050,RJ,despesa,2025,9,2025-09
+2025-11-02 06:28:00,Sistemas,298684,Sistemas - #3408,RJ,despesa,2025,11,2025-11
+2025-02-03 16:54:00,Folha de pagamento,155366,Folha de pagamento - #9907,RJ,despesa,2025,2,2025-02
+2025-03-03 08:16:00,Alimentação,286321,Alimentação - #9993,RJ,despesa,2025,3,2025-03
+2025-03-03 17:52:00,Folha de pagamento,229801,Folha de pagamento - #9847,RJ,despesa,2025,3,2025-03
+2025-05-03 13:06:00,Folha de pagamento,371386,Folha de pagamento - #4756,RJ,despesa,2025,5,2025-05
+2025-06-03 01:27:00,Folha de pagamento,148369,Folha de pagamento - #4363,RJ,despesa,2025,6,2025-06
+2025-06-03 08:45:00,Expedição,275292,Expedição - #9697,RJ,despesa,2025,6,2025-06
+2025-06-03 17:56:00,Aluguel,21028,Aluguel - #3071,RJ,despesa,2025,6,2025-06
+2025-06-03 19:34:00,Compras de equipamentos,186208,Compras de equipamentos - #4532,RJ,despesa,2025,6,2025-06
+2025-06-03 23:51:00,Aluguel,337093,Aluguel - #2328,RJ,despesa,2025,6,2025-06
+2025-07-03 15:51:00,Aluguel,242426,Aluguel - #8192,RJ,despesa,2025,7,2025-07
+2025-08-03 17:35:00,Devoluções e ressarcimento,246572,Devoluções e ressarcimento - #6556,RJ,despesa,2025,8,2025-08
+2025-08-03 23:44:00,Compras de equipamentos,335338,Compras de equipamentos - #2854,RJ,despesa,2025,8,2025-08
+2025-09-03 19:13:00,Folha de pagamento,19600,Folha de pagamento - #1328,RJ,despesa,2025,9,2025-09
+2025-10-03 12:49:00,Folha de pagamento,151591,Folha de pagamento - #8616,RJ,despesa,2025,10,2025-10
+2025-11-03 00:02:00,Manutenção de equipamento,31873,Manutenção de equipamento - #1188,RJ,despesa,2025,11,2025-11
+2025-12-03 10:24:00,Expedição,336828,Expedição - #2886,RJ,despesa,2025,12,2025-12
+2025-03-04 20:43:00,Folha de pagamento,368153,Folha de pagamento - #9070,RJ,despesa,2025,3,2025-03
+2025-04-04 14:32:00,Manutenção de equipamento,204304,Manutenção de equipamento - #7671,RJ,despesa,2025,4,2025-04
+2025-05-04 13:49:00,Folha de pagamento,345734,Folha de pagamento - #1294,RJ,despesa,2025,5,2025-05
+2025-06-04 06:16:00,Aluguel,360188,Aluguel - #6579,RJ,despesa,2025,6,2025-06
+2025-07-04 00:51:00,Compras de equipamentos,271633,Compras de equipamentos - #2748,RJ,despesa,2025,7,2025-07
+2025-07-04 01:33:00,Manutenção predial,192864,Manutenção predial - #4328,RJ,despesa,2025,7,2025-07
+2025-08-04 22:24:00,Materiais de Escritório,212556,Materiais de Escritório - #8737,RJ,despesa,2025,8,2025-08
+2025-09-04 10:21:00,Folha de pagamento,386813,Folha de pagamento - #2257,RJ,despesa,2025,9,2025-09
+2025-01-05 00:42:00,Serviços de terceiros,124806,Serviços de terceiros - #9419,RJ,despesa,2025,1,2025-01
+2025-01-05 12:07:00,Embalagem,237064,Embalagem - #7912,RJ,despesa,2025,1,2025-01
+2025-02-05 00:53:00,Embalagem,234688,Embalagem - #8838,RJ,despesa,2025,2,2025-02
+2025-02-05 22:28:00,Energia,209018,Energia - #3289,RJ,despesa,2025,2,2025-02
+2025-03-05 04:59:00,Contabilidade,150902,Contabilidade - #6863,RJ,despesa,2025,3,2025-03
+2025-03-05 12:33:00,Aluguel,190935,Aluguel - #5575,RJ,despesa,2025,3,2025-03
+2025-06-05 06:22:00,Expedição,254852,Expedição - #7575,RJ,despesa,2025,6,2025-06
+2025-07-05 00:35:00,Materiais de Escritório,304763,Materiais de Escritório - #7978,RJ,despesa,2025,7,2025-07
+2025-07-05 08:25:00,Folha de pagamento,226412,Folha de pagamento - #3440,RJ,despesa,2025,7,2025-07
+2025-07-05 19:21:00,Aluguel,121891,Aluguel - #1417,RJ,despesa,2025,7,2025-07
+2025-09-05 00:25:00,Serviços de terceiros,275505,Serviços de terceiros - #9584,RJ,despesa,2025,9,2025-09
+2025-09-05 02:12:00,Expedição,231322,Expedição - #4320,RJ,despesa,2025,9,2025-09
+2025-11-05 18:21:00,Companhia de mídia,302875,Companhia de mídia - #2969,RJ,despesa,2025,11,2025-11
+2025-12-05 07:40:00,Aluguel,303628,Aluguel - #5425,RJ,despesa,2025,12,2025-12
+2025-01-06 20:31:00,Energia,179744,Energia - #5306,RJ,despesa,2025,1,2025-01
+2025-04-06 05:17:00,Aluguel,196142,Aluguel - #9876,RJ,despesa,2025,4,2025-04
+2025-05-06 10:33:00,Fretes,275445,Fretes - #4213,RJ,despesa,2025,5,2025-05
+2025-05-06 21:34:00,Embalagem,297884,Embalagem - #5411,RJ,despesa,2025,5,2025-05
+2025-07-06 09:40:00,Folha de pagamento,296624,Folha de pagamento - #2965,RJ,despesa,2025,7,2025-07
+2025-09-06 02:43:00,Energia,22888,Energia - #6371,RJ,despesa,2025,9,2025-09
+2025-11-06 12:10:00,Folha de pagamento,229665,Folha de pagamento - #3815,RJ,despesa,2025,11,2025-11
+2025-11-06 21:29:00,Expedição,273716,Expedição - #1627,RJ,despesa,2025,11,2025-11
+2025-12-06 19:18:00,Folha de pagamento,161517,Folha de pagamento - #5040,RJ,despesa,2025,12,2025-12
+2025-06-07 02:29:00,Embalagem,247178,Embalagem - #4523,RJ,despesa,2025,6,2025-06
+2025-06-07 05:57:00,Expedição,375855,Expedição - #8865,RJ,despesa,2025,6,2025-06
+2025-09-07 08:36:00,Vale Transporte,228287,Vale Transporte - #9161,RJ,despesa,2025,9,2025-09
+2025-09-07 23:23:00,Contabilidade,256986,Contabilidade - #5352,RJ,despesa,2025,9,2025-09
+2025-12-07 22:15:00,Folha de pagamento,227689,Folha de pagamento - #9850,RJ,despesa,2025,12,2025-12
+2025-03-08 23:49:00,Folha de pagamento,143743,Folha de pagamento - #1420,RJ,despesa,2025,3,2025-03
+2025-04-08 14:25:00,Água,294173,Água - #2474,RJ,despesa,2025,4,2025-04
+2025-06-08 03:45:00,Companhia de mídia,274176,Companhia de mídia - #1406,RJ,despesa,2025,6,2025-06
+2025-07-08 00:51:00,Folha de pagamento,148886,Folha de pagamento - #7759,RJ,despesa,2025,7,2025-07
+2025-08-08 10:05:00,Contabilidade,294102,Contabilidade - #5714,RJ,despesa,2025,8,2025-08
+2025-08-08 14:07:00,Serviços de terceiros,301707,Serviços de terceiros - #5513,RJ,despesa,2025,8,2025-08
+2025-09-08 05:52:00,Folha de pagamento,26211,Folha de pagamento - #1124,RJ,despesa,2025,9,2025-09
+2025-10-08 04:13:00,Energia,281233,Energia - #1443,RJ,despesa,2025,10,2025-10
+2025-10-08 19:04:00,Compras de equipamentos,124359,Compras de equipamentos - #8255,RJ,despesa,2025,10,2025-10
+2025-02-09 08:02:00,Expedição,155175,Expedição - #6810,RJ,despesa,2025,2,2025-02
+2025-04-09 08:57:00,Folha de pagamento,147495,Folha de pagamento - #2448,RJ,despesa,2025,4,2025-04
+2025-06-09 03:28:00,Alimentação,172318,Alimentação - #6833,RJ,despesa,2025,6,2025-06
+2025-09-09 17:02:00,Companhia de mídia,283838,Companhia de mídia - #8771,RJ,despesa,2025,9,2025-09
+2025-09-09 19:27:00,Folha de pagamento,346039,Folha de pagamento - #5352,RJ,despesa,2025,9,2025-09
+2025-10-09 04:04:00,Contabilidade,347661,Contabilidade - #1190,RJ,despesa,2025,10,2025-10
+2025-10-09 19:24:00,Expedição,344772,Expedição - #9958,RJ,despesa,2025,10,2025-10
+2025-11-09 03:24:00,Folha de pagamento,315111,Folha de pagamento - #3618,RJ,despesa,2025,11,2025-11
+2025-12-09 18:48:00,Manutenção de equipamento,188098,Manutenção de equipamento - #7662,RJ,despesa,2025,12,2025-12
+2024-01-01 01:42:00,Embalagem,414527,Embalagem - #5365,SP,despesa,2024,1,2024-01
+2024-01-01 15:05:00,Serviços de terceiros,18319,Serviços de terceiros - #1118,SP,despesa,2024,1,2024-01
+2024-02-01 04:06:00,Materiais de Escritório,191457,Materiais de Escritório - #7162,SP,despesa,2024,2,2024-02
+2024-03-01 03:07:00,Fretes,202506,Fretes - #4613,SP,despesa,2024,3,2024-03
+2024-03-01 17:41:00,Internet,423486,Internet - #9186,SP,despesa,2024,3,2024-03
+2024-03-01 22:41:00,Folha de pagamento,318877,Folha de pagamento - #5648,SP,despesa,2024,3,2024-03
+2024-04-01 08:09:00,Folha de pagamento,411781,Folha de pagamento - #7801,SP,despesa,2024,4,2024-04
+2024-06-01 17:02:00,Embalagem,374892,Embalagem - #4129,SP,despesa,2024,6,2024-06
+2024-07-01 00:46:00,Folha de pagamento,179689,Folha de pagamento - #4907,SP,despesa,2024,7,2024-07
+2024-07-01 13:21:00,Aluguel,372606,Aluguel - #7586,SP,despesa,2024,7,2024-07
+2024-11-01 02:53:00,Fretes,183484,Fretes - #5750,SP,despesa,2024,11,2024-11
+2024-11-01 12:36:00,Folha de pagamento,23858,Folha de pagamento - #9444,SP,despesa,2024,11,2024-11
+2024-12-01 10:43:00,Materiais de Escritório,25138,Materiais de Escritório - #7563,SP,despesa,2024,12,2024-12
+2024-12-01 17:10:00,Folha de pagamento,358094,Folha de pagamento - #4991,SP,despesa,2024,12,2024-12
+2024-02-02 16:58:00,Serviços de terceiros,296838,Serviços de terceiros - #6963,SP,despesa,2024,2,2024-02
+2024-03-02 00:55:00,Folha de pagamento,454972,Folha de pagamento - #4806,SP,despesa,2024,3,2024-03
+2024-03-02 12:57:00,Fretes,425754,Fretes - #6454,SP,despesa,2024,3,2024-03
+2024-04-02 12:23:00,Compras de equipamentos,377561,Compras de equipamentos - #1669,SP,despesa,2024,4,2024-04
+2024-05-02 15:09:00,Folha de pagamento,362085,Folha de pagamento - #4346,SP,despesa,2024,5,2024-05
+2024-06-02 19:59:00,Contabilidade,496152,Contabilidade - #9770,SP,despesa,2024,6,2024-06
+2024-06-02 20:35:00,Energia,47755,Energia - #2097,SP,despesa,2024,6,2024-06
+2024-06-02 22:44:00,Folha de pagamento,234552,Folha de pagamento - #3514,SP,despesa,2024,6,2024-06
+2024-07-02 21:05:00,Vale Transporte,271024,Vale Transporte - #6500,SP,despesa,2024,7,2024-07
+2024-10-02 01:09:00,Internet,42632,Internet - #5659,SP,despesa,2024,10,2024-10
+2024-10-02 02:06:00,Compras de equipamentos,202829,Compras de equipamentos - #5521,SP,despesa,2024,10,2024-10
+2024-10-02 05:50:00,Compras de equipamentos,196044,Compras de equipamentos - #4715,SP,despesa,2024,10,2024-10
+2024-10-02 13:48:00,Alimentação,427727,Alimentação - #9887,SP,despesa,2024,10,2024-10
+2024-12-02 21:44:00,Contabilidade,342728,Contabilidade - #2075,SP,despesa,2024,12,2024-12
+2024-02-03 21:32:00,Folha de pagamento,156079,Folha de pagamento - #1971,SP,despesa,2024,2,2024-02
+2024-03-03 03:52:00,Segurança e Monitoramento,251899,Segurança e Monitoramento - #1229,SP,despesa,2024,3,2024-03
+2024-05-03 16:14:00,Folha de pagamento,251079,Folha de pagamento - #4087,SP,despesa,2024,5,2024-05
+2024-06-03 18:03:00,Fretes,335833,Fretes - #6237,SP,despesa,2024,6,2024-06
+2024-07-03 04:05:00,Folha de pagamento,205354,Folha de pagamento - #2830,SP,despesa,2024,7,2024-07
+2024-07-03 05:42:00,Embalagem,272858,Embalagem - #1479,SP,despesa,2024,7,2024-07
+2024-10-03 00:47:00,Folha de pagamento,197754,Folha de pagamento - #2943,SP,despesa,2024,10,2024-10
+2024-01-04 20:45:00,Folha de pagamento,451171,Folha de pagamento - #4056,SP,despesa,2024,1,2024-01
+2024-02-04 02:20:00,Serviços de terceiros,273761,Serviços de terceiros - #5882,SP,despesa,2024,2,2024-02
+2024-03-04 20:52:00,Folha de pagamento,449194,Folha de pagamento - #9268,SP,despesa,2024,3,2024-03
+2024-04-04 10:10:00,Fretes,31096,Fretes - #9821,SP,despesa,2024,4,2024-04
+2024-04-04 22:43:00,Companhia de mídia,367556,Companhia de mídia - #6504,SP,despesa,2024,4,2024-04
+2024-05-04 06:01:00,Folha de pagamento,426453,Folha de pagamento - #6087,SP,despesa,2024,5,2024-05
+2024-05-04 07:09:00,Energia,410895,Energia - #5919,SP,despesa,2024,5,2024-05
+2024-06-04 20:54:00,Expedição,270266,Expedição - #8960,SP,despesa,2024,6,2024-06
+2024-07-04 21:52:00,Vale Transporte,263214,Vale Transporte - #8656,SP,despesa,2024,7,2024-07
+2024-09-04 00:44:00,Compras de equipamentos,364596,Compras de equipamentos - #1364,SP,despesa,2024,9,2024-09
+2024-09-04 04:01:00,Folha de pagamento,199409,Folha de pagamento - #5551,SP,despesa,2024,9,2024-09
+2024-09-04 19:32:00,Sistemas,272445,Sistemas - #9971,SP,despesa,2024,9,2024-09
+2024-09-04 21:38:00,Embalagem,179263,Embalagem - #7649,SP,despesa,2024,9,2024-09
+2024-05-05 01:14:00,Aluguel,231976,Aluguel - #1587,SP,despesa,2024,5,2024-05
+2024-05-05 17:02:00,Expedição,377263,Expedição - #3938,SP,despesa,2024,5,2024-05
+2024-06-05 22:29:00,Contabilidade,37082,Contabilidade - #2900,SP,despesa,2024,6,2024-06
+2024-07-05 13:11:00,Expedição,370224,Expedição - #3391,SP,despesa,2024,7,2024-07
+2024-07-05 19:13:00,Sistemas,353838,Sistemas - #5636,SP,despesa,2024,7,2024-07
+2024-09-05 07:39:00,Aluguel,355744,Aluguel - #5068,SP,despesa,2024,9,2024-09
+2024-10-05 05:53:00,Folha de pagamento,364288,Folha de pagamento - #9335,SP,despesa,2024,10,2024-10
+2024-10-05 23:31:00,Serviços de terceiros,187391,Serviços de terceiros - #3133,SP,despesa,2024,10,2024-10
+2024-11-05 01:08:00,Folha de pagamento,184244,Folha de pagamento - #5603,SP,despesa,2024,11,2024-11
+2024-11-05 22:33:00,Folha de pagamento,311866,Folha de pagamento - #3323,SP,despesa,2024,11,2024-11
+2024-11-05 23:31:00,Compras de equipamentos,206149,Compras de equipamentos - #3478,SP,despesa,2024,11,2024-11
+2024-12-05 19:42:00,Contabilidade,293979,Contabilidade - #1745,SP,despesa,2024,12,2024-12
+2024-02-06 16:01:00,Folha de pagamento,54435,Folha de pagamento - #6174,SP,despesa,2024,2,2024-02
+2024-02-06 16:06:00,Fretes,43447,Fretes - #2934,SP,despesa,2024,2,2024-02
+2024-03-06 21:30:00,Expedição,345909,Expedição - #3839,SP,despesa,2024,3,2024-03
+2024-04-06 19:14:00,Folha de pagamento,214112,Folha de pagamento - #4671,SP,despesa,2024,4,2024-04
+2024-09-06 20:26:00,Água,417835,Água - #8755,SP,despesa,2024,9,2024-09
+2024-10-06 23:12:00,Aluguel,42361,Aluguel - #6633,SP,despesa,2024,10,2024-10
+2024-11-06 11:49:00,Internet,545989,Internet - #5382,SP,despesa,2024,11,2024-11
+2024-12-06 08:22:00,Manutenção de equipamento,213413,Manutenção de equipamento - #3598,SP,despesa,2024,12,2024-12
+2024-12-06 10:52:00,Folha de pagamento,483236,Folha de pagamento - #3014,SP,despesa,2024,12,2024-12
+2024-04-07 08:03:00,Energia,202876,Energia - #8615,SP,despesa,2024,4,2024-04
+2024-04-07 10:09:00,Folha de pagamento,206076,Folha de pagamento - #6311,SP,despesa,2024,4,2024-04
+2024-04-07 19:54:00,Materiais de Escritório,27159,Materiais de Escritório - #2807,SP,despesa,2024,4,2024-04
+2024-04-07 20:35:00,Vale Transporte,244022,Vale Transporte - #4152,SP,despesa,2024,4,2024-04
+2024-05-07 04:50:00,Aluguel,403581,Aluguel - #7910,SP,despesa,2024,5,2024-05
+2024-05-07 05:16:00,Folha de pagamento,210303,Folha de pagamento - #2468,SP,despesa,2024,5,2024-05
+2024-06-07 13:01:00,Folha de pagamento,444502,Folha de pagamento - #9649,SP,despesa,2024,6,2024-06
+2024-09-07 02:07:00,Folha de pagamento,402274,Folha de pagamento - #9876,SP,despesa,2024,9,2024-09
+2024-10-07 11:19:00,Folha de pagamento,370582,Folha de pagamento - #8961,SP,despesa,2024,10,2024-10
+2024-11-07 02:51:00,Fretes,318205,Fretes - #7711,SP,despesa,2024,11,2024-11
+2024-11-07 05:01:00,Embalagem,370444,Embalagem - #1958,SP,despesa,2024,11,2024-11
+2024-01-08 13:41:00,Devoluções e ressarcimento,210228,Devoluções e ressarcimento - #1849,SP,despesa,2024,1,2024-01
+2024-01-08 16:37:00,Folha de pagamento,421823,Folha de pagamento - #3369,SP,despesa,2024,1,2024-01
+2024-02-08 01:08:00,Folha de pagamento,477924,Folha de pagamento - #8140,SP,despesa,2024,2,2024-02
+2024-03-08 18:50:00,Embalagem,488929,Embalagem - #4172,SP,despesa,2024,3,2024-03
+2024-03-08 18:51:00,Folha de pagamento,523019,Folha de pagamento - #4696,SP,despesa,2024,3,2024-03
+2024-05-08 15:19:00,Serviços de terceiros,518248,Serviços de terceiros - #6618,SP,despesa,2024,5,2024-05
+2024-05-08 20:32:00,Compras de equipamentos,438714,Compras de equipamentos - #6822,SP,despesa,2024,5,2024-05
+2024-07-08 20:58:00,Folha de pagamento,422797,Folha de pagamento - #2120,SP,despesa,2024,7,2024-07
+2024-08-08 03:30:00,Fretes,363255,Fretes - #6583,SP,despesa,2024,8,2024-08
+2024-10-08 02:40:00,Folha de pagamento,234707,Folha de pagamento - #2584,SP,despesa,2024,10,2024-10
+2024-11-08 13:54:00,Fretes,360783,Fretes - #5489,SP,despesa,2024,11,2024-11
+2024-01-09 04:28:00,Folha de pagamento,33786,Folha de pagamento - #7541,SP,despesa,2024,1,2024-01
+2024-01-09 11:08:00,Fretes,31214,Fretes - #3102,SP,despesa,2024,1,2024-01
+2024-02-09 04:09:00,Vale Transporte,258158,Vale Transporte - #7404,SP,despesa,2024,2,2024-02
+2024-03-09 10:54:00,Folha de pagamento,416574,Folha de pagamento - #8025,SP,despesa,2024,3,2024-03
+2024-03-09 14:03:00,Expedição,273725,Expedição - #9495,SP,despesa,2024,3,2024-03
+2024-04-09 10:36:00,Folha de pagamento,288999,Folha de pagamento - #5991,SP,despesa,2024,4,2024-04
+2024-04-09 21:35:00,Aluguel,331286,Aluguel - #1525,SP,despesa,2024,4,2024-04
+2024-05-09 22:47:00,Expedição,217851,Expedição - #5278,SP,despesa,2024,5,2024-05
+2024-07-09 12:04:00,Materiais de Limpeza,321204,Materiais de Limpeza - #7331,SP,despesa,2024,7,2024-07
+2024-08-09 16:21:00,Embalagem,260197,Embalagem - #9043,SP,despesa,2024,8,2024-08
+2024-10-09 09:52:00,Aluguel,396951,Aluguel - #7616,SP,despesa,2024,10,2024-10
+2024-10-09 18:12:00,Embalagem,226204,Embalagem - #8519,SP,despesa,2024,10,2024-10
+2024-11-09 13:25:00,Aluguel,381036,Aluguel - #2814,SP,despesa,2024,11,2024-11
+2024-01-10 19:58:00,Aluguel,21695,Aluguel - #8354,SP,despesa,2024,1,2024-01
+2024-03-10 09:38:00,Sistemas,274065,Sistemas - #3503,SP,despesa,2024,3,2024-03
+2024-03-10 15:04:00,Embalagem,270556,Embalagem - #1853,SP,despesa,2024,3,2024-03
+2024-05-10 06:08:00,Embalagem,21881,Embalagem - #3845,SP,despesa,2024,5,2024-05
+2024-06-10 08:24:00,Água,188747,Água - #6011,SP,despesa,2024,6,2024-06
+2024-06-10 19:15:00,Folha de pagamento,27978,Folha de pagamento - #5675,SP,despesa,2024,6,2024-06
+2024-07-10 04:24:00,Segurança e Monitoramento,328673,Segurança e Monitoramento - #1621,SP,despesa,2024,7,2024-07
+2024-10-10 20:37:00,Energia,198502,Energia - #7697,SP,despesa,2024,10,2024-10
+2024-11-10 20:50:00,Folha de pagamento,228284,Folha de pagamento - #1648,SP,despesa,2024,11,2024-11
+2024-12-10 12:24:00,Aluguel,188375,Aluguel - #8712,SP,despesa,2024,12,2024-12
+2024-01-11 05:59:00,Manutenção de equipamento,284752,Manutenção de equipamento - #6349,SP,despesa,2024,1,2024-01
+2024-04-11 09:05:00,Folha de pagamento,27064,Folha de pagamento - #2460,SP,despesa,2024,4,2024-04
+2024-07-11 15:18:00,Embalagem,332455,Embalagem - #7171,SP,despesa,2024,7,2024-07
+2024-08-11 19:31:00,Expedição,310444,Expedição - #2333,SP,despesa,2024,8,2024-08
+2024-09-11 22:48:00,Fretes,167962,Fretes - #5072,SP,despesa,2024,9,2024-09
+2024-10-11 19:12:00,Serviços de terceiros,332752,Serviços de terceiros - #3345,SP,despesa,2024,10,2024-10
+2024-11-11 11:51:00,Materiais de Limpeza,193673,Materiais de Limpeza - #3069,SP,despesa,2024,11,2024-11
+2024-11-11 12:36:00,Folha de pagamento,264443,Folha de pagamento - #1027,SP,despesa,2024,11,2024-11
+2024-12-11 01:51:00,Aluguel,19275,Aluguel - #6333,SP,despesa,2024,12,2024-12
+2024-03-12 08:43:00,Energia,210955,Energia - #3346,SP,despesa,2024,3,2024-03
+2024-03-12 11:58:00,Folha de pagamento,187962,Folha de pagamento - #5476,SP,despesa,2024,3,2024-03
+2024-03-12 20:46:00,Alimentação,429953,Alimentação - #4156,SP,despesa,2024,3,2024-03
+2024-04-12 21:35:00,Folha de pagamento,268881,Folha de pagamento - #2080,SP,despesa,2024,4,2024-04
+2024-05-12 15:31:00,Materiais de Escritório,262733,Materiais de Escritório - #9722,SP,despesa,2024,5,2024-05
+2024-05-12 18:31:00,Alimentação,334957,Alimentação - #6127,SP,despesa,2024,5,2024-05
+2024-06-12 18:03:00,Manutenção predial,454595,Manutenção predial - #5683,SP,despesa,2024,6,2024-06
+2024-08-12 12:06:00,Energia,368382,Energia - #3023,SP,despesa,2024,8,2024-08
+2024-08-12 21:38:00,Expedição,226917,Expedição - #8500,SP,despesa,2024,8,2024-08
+2024-09-12 04:46:00,Embalagem,237463,Embalagem - #7914,SP,despesa,2024,9,2024-09
+2024-09-12 08:24:00,Aluguel,37013,Aluguel - #3675,SP,despesa,2024,9,2024-09
+2024-12-12 14:32:00,Folha de pagamento,463802,Folha de pagamento - #5519,SP,despesa,2024,12,2024-12
+2024-12-12 19:34:00,Alimentação,417256,Alimentação - #4438,SP,despesa,2024,12,2024-12
+2024-12-12 22:36:00,Aluguel,25196,Aluguel - #5620,SP,despesa,2024,12,2024-12
+2025-01-01 01:42:00,Folha de pagamento,29577,Folha de pagamento - #6269,SP,despesa,2025,1,2025-01
+2025-01-01 16:29:00,Embalagem,39671,Embalagem - #9602,SP,despesa,2025,1,2025-01
+2025-04-01 04:40:00,Aluguel,375018,Aluguel - #2971,SP,despesa,2025,4,2025-04
+2025-04-01 22:46:00,Serviços de terceiros,313237,Serviços de terceiros - #3968,SP,despesa,2025,4,2025-04
+2025-05-01 12:02:00,Folha de pagamento,420382,Folha de pagamento - #4148,SP,despesa,2025,5,2025-05
+2025-06-01 07:02:00,Água,336426,Água - #4902,SP,despesa,2025,6,2025-06
+2025-07-01 05:00:00,Embalagem,407557,Embalagem - #4568,SP,despesa,2025,7,2025-07
+2025-07-01 13:35:00,Aluguel,213846,Aluguel - #5137,SP,despesa,2025,7,2025-07
+2025-08-01 20:17:00,Embalagem,322569,Embalagem - #7292,SP,despesa,2025,8,2025-08
+2025-09-01 15:23:00,Sistemas,402383,Sistemas - #5986,SP,despesa,2025,9,2025-09
+2025-10-01 03:17:00,Embalagem,436303,Embalagem - #5596,SP,despesa,2025,10,2025-10
+2025-01-02 22:27:00,Energia,393925,Energia - #1886,SP,despesa,2025,1,2025-01
+2025-04-02 08:58:00,Folha de pagamento,173978,Folha de pagamento - #7047,SP,despesa,2025,4,2025-04
+2025-05-02 01:56:00,Folha de pagamento,237849,Folha de pagamento - #1526,SP,despesa,2025,5,2025-05
+2025-05-02 03:44:00,Aluguel,27037,Aluguel - #3344,SP,despesa,2025,5,2025-05
+2025-05-02 20:09:00,Fretes,251417,Fretes - #3421,SP,despesa,2025,5,2025-05
+2025-05-02 23:33:00,Contabilidade,167471,Contabilidade - #5907,SP,despesa,2025,5,2025-05
+2025-06-02 12:22:00,Manutenção de equipamento,204711,Manutenção de equipamento - #9097,SP,despesa,2025,6,2025-06
+2025-06-02 16:10:00,Embalagem,377565,Embalagem - #7494,SP,despesa,2025,6,2025-06
+2025-08-02 11:00:00,Expedição,318063,Expedição - #1281,SP,despesa,2025,8,2025-08
+2025-09-02 02:33:00,Materiais de Escritório,185997,Materiais de Escritório - #3050,SP,despesa,2025,9,2025-09
+2025-12-02 04:05:00,Aluguel,385431,Aluguel - #2262,SP,despesa,2025,12,2025-12
+2025-12-02 04:18:00,Compras de equipamentos,325599,Compras de equipamentos - #3361,SP,despesa,2025,12,2025-12
+2025-01-03 19:59:00,Aluguel,245459,Aluguel - #2698,SP,despesa,2025,1,2025-01
+2025-02-03 02:57:00,Folha de pagamento,284496,Folha de pagamento - #8021,SP,despesa,2025,2,2025-02
+2025-02-03 17:09:00,Folha de pagamento,362092,Folha de pagamento - #3384,SP,despesa,2025,2,2025-02
+2025-03-03 09:55:00,Folha de pagamento,340814,Folha de pagamento - #8396,SP,despesa,2025,3,2025-03
+2025-04-03 21:26:00,Fretes,361295,Fretes - #9531,SP,despesa,2025,4,2025-04
+2025-06-03 14:27:00,Folha de pagamento,173606,Folha de pagamento - #3898,SP,despesa,2025,6,2025-06
+2025-06-03 17:27:00,Água,382223,Água - #5669,SP,despesa,2025,6,2025-06
+2025-07-03 00:48:00,Folha de pagamento,386606,Folha de pagamento - #7929,SP,despesa,2025,7,2025-07
+2025-07-03 22:47:00,Embalagem,257363,Embalagem - #2873,SP,despesa,2025,7,2025-07
+2025-11-03 18:02:00,Embalagem,389992,Embalagem - #7230,SP,despesa,2025,11,2025-11
+2025-01-04 03:11:00,Folha de pagamento,50434,Folha de pagamento - #6286,SP,despesa,2025,1,2025-01
+2025-02-04 00:08:00,Aluguel,424917,Aluguel - #6289,SP,despesa,2025,2,2025-02
+2025-02-04 10:41:00,Materiais de Escritório,469443,Materiais de Escritório - #2137,SP,despesa,2025,2,2025-02
+2025-02-04 12:19:00,Internet,29684,Internet - #8447,SP,despesa,2025,2,2025-02
+2025-03-04 11:45:00,Internet,292374,Internet - #5822,SP,despesa,2025,3,2025-03
+2025-04-04 18:50:00,Eventos,249561,Eventos - #6105,SP,despesa,2025,4,2025-04
+2025-06-04 11:15:00,Sistemas,510044,Sistemas - #4525,SP,despesa,2025,6,2025-06
+2025-07-04 23:31:00,Folha de pagamento,195263,Folha de pagamento - #8309,SP,despesa,2025,7,2025-07
+2025-09-04 05:12:00,Materiais de Escritório,450778,Materiais de Escritório - #5605,SP,despesa,2025,9,2025-09
+2025-09-04 13:07:00,Segurança e Monitoramento,201476,Segurança e Monitoramento - #8418,SP,despesa,2025,9,2025-09
+2025-09-04 18:26:00,Eventos,202083,Eventos - #9691,SP,despesa,2025,9,2025-09
+2025-11-04 06:12:00,Folha de pagamento,253734,Folha de pagamento - #9092,SP,despesa,2025,11,2025-11
+2025-11-04 18:24:00,Folha de pagamento,199391,Folha de pagamento - #1348,SP,despesa,2025,11,2025-11
+2025-12-04 04:49:00,Expedição,346884,Expedição - #3003,SP,despesa,2025,12,2025-12
+2025-12-04 12:05:00,Folha de pagamento,261451,Folha de pagamento - #6131,SP,despesa,2025,12,2025-12
+2025-01-05 05:16:00,Sistemas,380008,Sistemas - #2261,SP,despesa,2025,1,2025-01
+2025-01-05 15:59:00,Folha de pagamento,288932,Folha de pagamento - #3410,SP,despesa,2025,1,2025-01
+2025-02-05 15:59:00,Folha de pagamento,276032,Folha de pagamento - #5075,SP,despesa,2025,2,2025-02
+2025-05-05 11:56:00,Aluguel,336376,Aluguel - #9224,SP,despesa,2025,5,2025-05
+2025-05-05 16:18:00,Contabilidade,270747,Contabilidade - #3664,SP,despesa,2025,5,2025-05
+2025-06-05 04:49:00,Alimentação,19382,Alimentação - #2638,SP,despesa,2025,6,2025-06
+2025-07-05 09:52:00,Contabilidade,406699,Contabilidade - #3022,SP,despesa,2025,7,2025-07
+2025-08-05 18:47:00,Segurança e Monitoramento,302431,Segurança e Monitoramento - #8056,SP,despesa,2025,8,2025-08
+2025-09-05 21:31:00,Manutenção de equipamento,203016,Manutenção de equipamento - #6968,SP,despesa,2025,9,2025-09
+2025-10-05 00:27:00,Aluguel,211673,Aluguel - #1010,SP,despesa,2025,10,2025-10
+2025-10-05 02:51:00,Folha de pagamento,364754,Folha de pagamento - #1255,SP,despesa,2025,10,2025-10
+2025-11-05 21:04:00,Folha de pagamento,315132,Folha de pagamento - #4069,SP,despesa,2025,11,2025-11
+2025-01-06 20:42:00,Aluguel,301718,Aluguel - #4334,SP,despesa,2025,1,2025-01
+2025-01-06 23:10:00,Aluguel,423686,Aluguel - #2581,SP,despesa,2025,1,2025-01
+2025-02-06 19:16:00,Materiais de Escritório,339863,Materiais de Escritório - #1613,SP,despesa,2025,2,2025-02
+2025-02-06 19:34:00,Segurança e Monitoramento,356912,Segurança e Monitoramento - #1369,SP,despesa,2025,2,2025-02
+2025-03-06 05:41:00,Energia,448406,Energia - #6764,SP,despesa,2025,3,2025-03
+2025-03-06 14:48:00,Fretes,342516,Fretes - #1482,SP,despesa,2025,3,2025-03
+2025-05-06 00:23:00,Aluguel,416136,Aluguel - #7685,SP,despesa,2025,5,2025-05
+2025-05-06 16:19:00,Vale Transporte,522312,Vale Transporte - #2932,SP,despesa,2025,5,2025-05
+2025-06-06 18:45:00,Embalagem,423631,Embalagem - #9306,SP,despesa,2025,6,2025-06
+2025-06-06 23:57:00,Compras de equipamentos,236403,Compras de equipamentos - #7882,SP,despesa,2025,6,2025-06
+2025-10-06 08:24:00,Folha de pagamento,44219,Folha de pagamento - #6863,SP,despesa,2025,10,2025-10
+2025-11-06 03:44:00,Materiais de Escritório,209878,Materiais de Escritório - #7187,SP,despesa,2025,11,2025-11
+2025-12-06 19:57:00,Segurança e Monitoramento,214778,Segurança e Monitoramento - #3258,SP,despesa,2025,12,2025-12
+2025-01-07 08:51:00,Folha de pagamento,166035,Folha de pagamento - #5495,SP,despesa,2025,1,2025-01
+2025-02-07 17:45:00,Embalagem,379813,Embalagem - #1996,SP,despesa,2025,2,2025-02
+2025-02-07 19:15:00,Alimentação,161591,Alimentação - #2788,SP,despesa,2025,2,2025-02
+2025-03-07 08:57:00,Vale Transporte,227249,Vale Transporte - #6145,SP,despesa,2025,3,2025-03
+2025-06-07 21:32:00,Embalagem,172264,Embalagem - #8214,SP,despesa,2025,6,2025-06
+2025-07-07 10:32:00,Folha de pagamento,329112,Folha de pagamento - #9326,SP,despesa,2025,7,2025-07
+2025-08-07 17:18:00,Aluguel,21806,Aluguel - #7465,SP,despesa,2025,8,2025-08
+2025-09-07 08:01:00,Manutenção predial,256922,Manutenção predial - #6789,SP,despesa,2025,9,2025-09
+2025-09-07 11:17:00,Aluguel,271633,Aluguel - #5104,SP,despesa,2025,9,2025-09
+2025-10-07 19:01:00,Contabilidade,328987,Contabilidade - #7034,SP,despesa,2025,10,2025-10
+2025-11-07 08:54:00,Vale Transporte,405525,Vale Transporte - #8271,SP,despesa,2025,11,2025-11
+2025-11-07 23:53:00,Serviços de terceiros,236294,Serviços de terceiros - #8111,SP,despesa,2025,11,2025-11
+2025-12-07 10:26:00,Embalagem,255718,Embalagem - #7139,SP,despesa,2025,12,2025-12
+2025-01-08 15:53:00,Companhia de mídia,378246,Companhia de mídia - #1422,SP,despesa,2025,1,2025-01
+2025-02-08 13:44:00,Expedição,39493,Expedição - #7230,SP,despesa,2025,2,2025-02
+2025-03-08 04:17:00,Internet,333589,Internet - #2908,SP,despesa,2025,3,2025-03
+2025-03-08 15:35:00,Aluguel,381823,Aluguel - #4416,SP,despesa,2025,3,2025-03
+2025-06-08 09:53:00,Expedição,287484,Expedição - #5786,SP,despesa,2025,6,2025-06
+2025-07-08 17:53:00,Folha de pagamento,291564,Folha de pagamento - #3766,SP,despesa,2025,7,2025-07
+2025-08-08 20:22:00,Embalagem,227269,Embalagem - #9691,SP,despesa,2025,8,2025-08
+2025-08-08 21:12:00,Fretes,51636,Fretes - #8702,SP,despesa,2025,8,2025-08
+2025-09-08 15:46:00,Compras de equipamentos,411486,Compras de equipamentos - #6567,SP,despesa,2025,9,2025-09
+2025-09-08 16:13:00,Aluguel,51623,Aluguel - #7701,SP,despesa,2025,9,2025-09
+2025-10-08 03:14:00,Água,283928,Água - #5706,SP,despesa,2025,10,2025-10
+2025-10-08 18:27:00,Energia,486499,Energia - #8288,SP,despesa,2025,10,2025-10
+2025-11-08 01:27:00,Expedição,241477,Expedição - #9540,SP,despesa,2025,11,2025-11
+2025-11-08 05:32:00,Expedição,298462,Expedição - #5523,SP,despesa,2025,11,2025-11
+2025-01-09 06:17:00,Folha de pagamento,380781,Folha de pagamento - #7982,SP,despesa,2025,1,2025-01
+2025-01-09 07:13:00,Folha de pagamento,280289,Folha de pagamento - #3400,SP,despesa,2025,1,2025-01
+2025-01-09 09:07:00,Sistemas,214214,Sistemas - #5820,SP,despesa,2025,1,2025-01
+2025-01-09 09:44:00,Manutenção de equipamento,368424,Manutenção de equipamento - #4264,SP,despesa,2025,1,2025-01
+2025-05-09 03:46:00,Aluguel,261167,Aluguel - #5587,SP,despesa,2025,5,2025-05
+2025-06-09 16:47:00,Serviços de terceiros,392553,Serviços de terceiros - #3722,SP,despesa,2025,6,2025-06
+2025-09-09 15:29:00,Alimentação,206438,Alimentação - #6409,SP,despesa,2025,9,2025-09
+2025-10-09 11:39:00,Embalagem,237262,Embalagem - #7607,SP,despesa,2025,10,2025-10
+2025-11-09 16:05:00,Fretes,319011,Fretes - #4504,SP,despesa,2025,11,2025-11
+2025-12-09 18:41:00,Embalagem,303479,Embalagem - #3318,SP,despesa,2025,12,2025-12
+2024-01-01 12:16:00,Assinaturas,254129,Marketplace B,MG,receita,2024,1,2024-01
+2024-03-01 07:10:00,Assinaturas,264455,Loja Física MG,MG,receita,2024,3,2024-03
+2024-03-01 17:13:00,Marketplace,26920,Marketplace A,MG,receita,2024,3,2024-03
+2024-05-01 06:18:00,Vendas Online,30596,Site MG,MG,receita,2024,5,2024-05
+2024-06-01 08:29:00,Vendas Online,212172,Loja Física MG,MG,receita,2024,6,2024-06
+2024-07-01 06:34:00,Vendas Presencial,210477,Loja Física MG,MG,receita,2024,7,2024-07
+2024-07-01 12:57:00,Vendas Presencial,300976,Loja Física MG,MG,receita,2024,7,2024-07
+2024-09-01 12:08:00,Marketplace,217524,Loja Física MG,MG,receita,2024,9,2024-09
+2024-11-01 02:00:00,Serviços,329763,Site MG,MG,receita,2024,11,2024-11
+2024-02-02 08:24:00,Vendas Presencial,24078,Loja Física MG,MG,receita,2024,2,2024-02
+2024-03-02 13:26:00,Serviços,23011,Loja Física MG,MG,receita,2024,3,2024-03
+2024-04-02 14:08:00,Assinaturas,264902,Marketplace B,MG,receita,2024,4,2024-04
+2024-05-02 04:14:00,Vendas Presencial,227533,Marketplace A,MG,receita,2024,5,2024-05
+2024-08-02 08:21:00,Serviços,282505,Site MG,MG,receita,2024,8,2024-08
+2024-11-02 10:48:00,Assinaturas,256046,Marketplace B,MG,receita,2024,11,2024-11
+2024-01-03 02:14:00,Serviços,198312,Site MG,MG,receita,2024,1,2024-01
+2024-04-03 00:40:00,Vendas Presencial,279619,Marketplace A,MG,receita,2024,4,2024-04
+2024-04-03 14:44:00,Assinaturas,264292,Marketplace B,MG,receita,2024,4,2024-04
+2024-06-03 18:27:00,Assinaturas,189982,Site MG,MG,receita,2024,6,2024-06
+2024-01-04 19:56:00,Marketplace,187979,Marketplace A,MG,receita,2024,1,2024-01
+2024-02-04 10:15:00,Serviços,222275,Marketplace A,MG,receita,2024,2,2024-02
+2024-02-04 12:17:00,Vendas Online,299942,Loja Física MG,MG,receita,2024,2,2024-02
+2024-03-04 12:00:00,Serviços,215035,Site MG,MG,receita,2024,3,2024-03
+2024-03-04 17:13:00,Vendas Presencial,185158,Marketplace A,MG,receita,2024,3,2024-03
+2024-03-04 21:13:00,Serviços,289991,Site MG,MG,receita,2024,3,2024-03
+2024-04-04 21:55:00,Vendas Presencial,326511,Site MG,MG,receita,2024,4,2024-04
+2024-09-04 04:08:00,Marketplace,189407,Marketplace A,MG,receita,2024,9,2024-09
+2024-10-04 15:07:00,Vendas Presencial,254176,Marketplace A,MG,receita,2024,10,2024-10
+2024-11-04 04:50:00,Serviços,325911,Site MG,MG,receita,2024,11,2024-11
+2024-02-05 01:23:00,Marketplace,364418,Site MG,MG,receita,2024,2,2024-02
+2024-03-05 10:06:00,Assinaturas,26645,Marketplace B,MG,receita,2024,3,2024-03
+2024-04-05 04:16:00,Vendas Presencial,282001,Marketplace A,MG,receita,2024,4,2024-04
+2024-08-05 22:28:00,Serviços,30314,Marketplace A,MG,receita,2024,8,2024-08
+2024-09-05 23:54:00,Serviços,265168,Marketplace A,MG,receita,2024,9,2024-09
+2024-11-05 02:37:00,Vendas Presencial,232361,Marketplace B,MG,receita,2024,11,2024-11
+2024-12-05 11:58:00,Assinaturas,27764,Loja Física MG,MG,receita,2024,12,2024-12
+2024-12-05 16:04:00,Assinaturas,32187,Loja Física MG,MG,receita,2024,12,2024-12
+2024-03-06 10:42:00,Marketplace,386354,Loja Física MG,MG,receita,2024,3,2024-03
+2024-04-06 00:47:00,Assinaturas,206062,Loja Física MG,MG,receita,2024,4,2024-04
+2024-04-06 04:54:00,Assinaturas,37016,Marketplace A,MG,receita,2024,4,2024-04
+2024-05-06 02:15:00,Marketplace,26042,Marketplace B,MG,receita,2024,5,2024-05
+2024-05-06 19:43:00,Assinaturas,261517,Site MG,MG,receita,2024,5,2024-05
+2024-06-06 15:44:00,Marketplace,235016,Marketplace B,MG,receita,2024,6,2024-06
+2024-07-06 19:18:00,Assinaturas,255656,Marketplace A,MG,receita,2024,7,2024-07
+2024-09-06 20:50:00,Vendas Online,356041,Loja Física MG,MG,receita,2024,9,2024-09
+2024-12-06 11:28:00,Vendas Online,360871,Marketplace A,MG,receita,2024,12,2024-12
+2024-12-06 16:51:00,Vendas Presencial,374862,Site MG,MG,receita,2024,12,2024-12
+2024-02-07 09:45:00,Marketplace,33982,Loja Física MG,MG,receita,2024,2,2024-02
+2024-04-07 18:43:00,Assinaturas,343804,Loja Física MG,MG,receita,2024,4,2024-04
+2024-05-07 03:39:00,Serviços,231884,Marketplace A,MG,receita,2024,5,2024-05
+2024-05-07 21:15:00,Serviços,346546,Site MG,MG,receita,2024,5,2024-05
+2024-07-07 00:28:00,Assinaturas,262063,Marketplace A,MG,receita,2024,7,2024-07
+2024-07-07 07:17:00,Marketplace,368709,Marketplace A,MG,receita,2024,7,2024-07
+2024-09-07 20:50:00,Serviços,390854,Marketplace A,MG,receita,2024,9,2024-09
+2024-11-07 05:29:00,Serviços,300744,Marketplace B,MG,receita,2024,11,2024-11
+2024-11-07 15:22:00,Marketplace,363514,Marketplace B,MG,receita,2024,11,2024-11
+2024-11-07 21:07:00,Serviços,237272,Marketplace B,MG,receita,2024,11,2024-11
+2024-01-08 07:13:00,Vendas Online,278527,Site MG,MG,receita,2024,1,2024-01
+2024-02-08 08:24:00,Serviços,20274,Site MG,MG,receita,2024,2,2024-02
+2024-06-08 17:30:00,Vendas Presencial,227274,Marketplace B,MG,receita,2024,6,2024-06
+2024-08-08 09:56:00,Serviços,236538,Marketplace A,MG,receita,2024,8,2024-08
+2024-12-08 20:42:00,Serviços,279091,Marketplace B,MG,receita,2024,12,2024-12
+2024-03-09 14:38:00,Serviços,275803,Loja Física MG,MG,receita,2024,3,2024-03
+2024-03-09 23:57:00,Vendas Presencial,362271,Marketplace A,MG,receita,2024,3,2024-03
+2024-04-09 07:42:00,Marketplace,288997,Marketplace A,MG,receita,2024,4,2024-04
+2024-09-09 07:46:00,Assinaturas,272437,Marketplace A,MG,receita,2024,9,2024-09
+2024-09-09 13:19:00,Vendas Online,209325,Marketplace B,MG,receita,2024,9,2024-09
+2024-09-09 15:09:00,Vendas Presencial,230431,Loja Física MG,MG,receita,2024,9,2024-09
+2024-09-09 21:09:00,Assinaturas,332781,Loja Física MG,MG,receita,2024,9,2024-09
+2024-10-09 10:38:00,Vendas Presencial,247266,Loja Física MG,MG,receita,2024,10,2024-10
+2024-11-09 05:25:00,Marketplace,301711,Loja Física MG,MG,receita,2024,11,2024-11
+2024-11-09 13:52:00,Serviços,235836,Marketplace A,MG,receita,2024,11,2024-11
+2024-11-09 19:24:00,Marketplace,26442,Loja Física MG,MG,receita,2024,11,2024-11
+2024-12-09 03:59:00,Vendas Presencial,293215,Marketplace A,MG,receita,2024,12,2024-12
+2024-01-10 00:44:00,Vendas Online,203435,Loja Física MG,MG,receita,2024,1,2024-01
+2024-03-10 11:42:00,Vendas Presencial,349762,Site MG,MG,receita,2024,3,2024-03
+2024-06-10 08:05:00,Marketplace,281747,Marketplace B,MG,receita,2024,6,2024-06
+2024-08-10 04:45:00,Vendas Presencial,28847,Loja Física MG,MG,receita,2024,8,2024-08
+2024-01-11 01:53:00,Vendas Presencial,384297,Marketplace A,MG,receita,2024,1,2024-01
+2024-01-11 21:24:00,Marketplace,21057,Site MG,MG,receita,2024,1,2024-01
+2024-04-11 14:06:00,Vendas Presencial,281275,Site MG,MG,receita,2024,4,2024-04
+2024-05-11 18:06:00,Vendas Online,24973,Marketplace A,MG,receita,2024,5,2024-05
+2024-05-11 22:17:00,Vendas Online,326688,Marketplace A,MG,receita,2024,5,2024-05
+2024-07-11 10:09:00,Vendas Presencial,210238,Marketplace B,MG,receita,2024,7,2024-07
+2024-07-11 12:23:00,Vendas Online,392157,Marketplace B,MG,receita,2024,7,2024-07
+2024-07-11 16:15:00,Assinaturas,250827,Site MG,MG,receita,2024,7,2024-07
+2024-11-11 14:17:00,Vendas Online,370308,Marketplace A,MG,receita,2024,11,2024-11
+2024-02-12 03:21:00,Vendas Presencial,390688,Loja Física MG,MG,receita,2024,2,2024-02
+2024-02-12 11:00:00,Vendas Online,417208,Marketplace B,MG,receita,2024,2,2024-02
+2024-03-12 10:38:00,Assinaturas,377309,Site MG,MG,receita,2024,3,2024-03
+2024-03-12 21:22:00,Serviços,271456,Loja Física MG,MG,receita,2024,3,2024-03
+2024-04-12 00:13:00,Marketplace,293809,Site MG,MG,receita,2024,4,2024-04
+2024-04-12 14:11:00,Vendas Presencial,390946,Marketplace A,MG,receita,2024,4,2024-04
+2024-05-12 01:27:00,Assinaturas,479665,Marketplace A,MG,receita,2024,5,2024-05
+2024-06-12 11:56:00,Marketplace,32723,Marketplace A,MG,receita,2024,6,2024-06
+2024-08-12 08:36:00,Vendas Presencial,493195,Site MG,MG,receita,2024,8,2024-08
+2025-03-01 01:19:00,Assinaturas,369952,Marketplace B,MG,receita,2025,3,2025-03
+2025-04-01 12:32:00,Marketplace,312547,Marketplace A,MG,receita,2025,4,2025-04
+2025-07-01 10:26:00,Assinaturas,348148,Marketplace A,MG,receita,2025,7,2025-07
+2025-08-01 07:46:00,Vendas Presencial,406439,Site MG,MG,receita,2025,8,2025-08
+2025-08-01 22:56:00,Marketplace,274934,Marketplace A,MG,receita,2025,8,2025-08
+2025-11-01 20:11:00,Vendas Online,41240,Site MG,MG,receita,2025,11,2025-11
+2025-11-01 22:11:00,Vendas Online,31360,Loja Física MG,MG,receita,2025,11,2025-11
+2025-12-01 07:47:00,Marketplace,423893,Loja Física MG,MG,receita,2025,12,2025-12
+2025-01-02 12:09:00,Vendas Online,33714,Marketplace A,MG,receita,2025,1,2025-01
+2025-04-02 13:02:00,Serviços,251154,Site MG,MG,receita,2025,4,2025-04
+2025-06-02 15:08:00,Assinaturas,292638,Site MG,MG,receita,2025,6,2025-06
+2025-07-02 06:39:00,Marketplace,20556,Marketplace B,MG,receita,2025,7,2025-07
+2025-07-02 14:52:00,Vendas Presencial,27276,Marketplace B,MG,receita,2025,7,2025-07
+2025-09-02 19:12:00,Vendas Online,30992,Loja Física MG,MG,receita,2025,9,2025-09
+2025-04-03 05:42:00,Serviços,234753,Site MG,MG,receita,2025,4,2025-04
+2025-06-03 00:20:00,Vendas Presencial,183301,Loja Física MG,MG,receita,2025,6,2025-06
+2025-06-03 05:14:00,Marketplace,335271,Marketplace A,MG,receita,2025,6,2025-06
+2025-09-03 11:08:00,Marketplace,339857,Loja Física MG,MG,receita,2025,9,2025-09
+2025-09-03 23:56:00,Vendas Online,252719,Site MG,MG,receita,2025,9,2025-09
+2025-10-03 21:04:00,Vendas Online,235311,Marketplace A,MG,receita,2025,10,2025-10
+2025-06-04 12:40:00,Vendas Online,265224,Marketplace A,MG,receita,2025,6,2025-06
+2025-07-04 01:50:00,Serviços,264019,Marketplace A,MG,receita,2025,7,2025-07
+2025-08-04 11:05:00,Vendas Online,337626,Loja Física MG,MG,receita,2025,8,2025-08
+2025-11-04 03:51:00,Marketplace,315934,Marketplace B,MG,receita,2025,11,2025-11
+2025-12-04 08:14:00,Vendas Presencial,30074,Loja Física MG,MG,receita,2025,12,2025-12
+2025-12-04 21:25:00,Serviços,251509,Marketplace A,MG,receita,2025,12,2025-12
+2025-01-05 00:33:00,Vendas Presencial,38014,Marketplace B,MG,receita,2025,1,2025-01
+2025-06-05 03:18:00,Vendas Presencial,241289,Loja Física MG,MG,receita,2025,6,2025-06
+2025-07-05 02:11:00,Marketplace,212821,Site MG,MG,receita,2025,7,2025-07
+2025-07-05 10:01:00,Vendas Online,272789,Site MG,MG,receita,2025,7,2025-07
+2025-09-05 02:27:00,Vendas Presencial,216671,Marketplace B,MG,receita,2025,9,2025-09
+2025-10-05 00:49:00,Marketplace,206837,Marketplace A,MG,receita,2025,10,2025-10
+2025-10-05 11:26:00,Vendas Presencial,215027,Marketplace B,MG,receita,2025,10,2025-10
+2025-10-05 15:34:00,Assinaturas,289146,Loja Física MG,MG,receita,2025,10,2025-10
+2025-10-05 20:47:00,Marketplace,317589,Loja Física MG,MG,receita,2025,10,2025-10
+2025-02-06 09:33:00,Marketplace,319071,Marketplace A,MG,receita,2025,2,2025-02
+2025-02-06 23:51:00,Assinaturas,379101,Site MG,MG,receita,2025,2,2025-02
+2025-04-06 01:29:00,Vendas Presencial,322174,Marketplace A,MG,receita,2025,4,2025-04
+2025-09-06 09:05:00,Assinaturas,373041,Marketplace A,MG,receita,2025,9,2025-09
+2025-09-06 11:56:00,Vendas Presencial,251676,Marketplace A,MG,receita,2025,9,2025-09
+2025-10-06 07:13:00,Marketplace,268382,Site MG,MG,receita,2025,10,2025-10
+2025-11-06 16:44:00,Vendas Presencial,304491,Site MG,MG,receita,2025,11,2025-11
+2025-03-07 03:45:00,Marketplace,25827,Site MG,MG,receita,2025,3,2025-03
+2025-03-07 08:20:00,Vendas Presencial,224841,Site MG,MG,receita,2025,3,2025-03
+2025-06-07 13:18:00,Vendas Online,302454,Marketplace A,MG,receita,2025,6,2025-06
+2025-06-07 18:57:00,Serviços,254396,Marketplace A,MG,receita,2025,6,2025-06
+2025-06-07 22:03:00,Marketplace,22416,Marketplace B,MG,receita,2025,6,2025-06
+2025-07-07 06:04:00,Assinaturas,292698,Loja Física MG,MG,receita,2025,7,2025-07
+2025-02-08 04:01:00,Vendas Online,444874,Site MG,MG,receita,2025,2,2025-02
+2025-04-08 14:19:00,Assinaturas,393375,Loja Física MG,MG,receita,2025,4,2025-04
+2025-05-08 22:51:00,Serviços,429672,Marketplace A,MG,receita,2025,5,2025-05
+2025-06-08 02:19:00,Marketplace,418273,Loja Física MG,MG,receita,2025,6,2025-06
+2025-06-08 08:07:00,Serviços,407574,Site MG,MG,receita,2025,6,2025-06
+2025-07-08 06:18:00,Serviços,397683,Marketplace B,MG,receita,2025,7,2025-07
+2025-07-08 17:22:00,Marketplace,262444,Marketplace B,MG,receita,2025,7,2025-07
+2025-08-08 07:09:00,Serviços,349455,Marketplace B,MG,receita,2025,8,2025-08
+2025-10-08 10:52:00,Serviços,395876,Site MG,MG,receita,2025,10,2025-10
+2025-12-08 15:29:00,Vendas Presencial,387264,Marketplace B,MG,receita,2025,12,2025-12
+2025-01-09 19:05:00,Serviços,369966,Marketplace A,MG,receita,2025,1,2025-01
+2025-02-09 20:16:00,Vendas Online,331079,Site MG,MG,receita,2025,2,2025-02
+2025-04-09 17:40:00,Assinaturas,360298,Marketplace B,MG,receita,2025,4,2025-04
+2025-06-09 14:25:00,Marketplace,251264,Loja Física MG,MG,receita,2025,6,2025-06
+2025-08-09 15:11:00,Serviços,369334,Site MG,MG,receita,2025,8,2025-08
+2025-08-09 23:18:00,Vendas Presencial,387763,Site MG,MG,receita,2025,8,2025-08
+2025-09-09 04:33:00,Assinaturas,397751,Site MG,MG,receita,2025,9,2025-09
+2025-10-09 14:24:00,Marketplace,279188,Site MG,MG,receita,2025,10,2025-10
+2025-11-09 02:09:00,Vendas Presencial,288041,Loja Física MG,MG,receita,2025,11,2025-11
+2025-11-09 08:17:00,Vendas Online,284354,Marketplace B,MG,receita,2025,11,2025-11
+2024-01-01 10:59:00,Serviços,322935,Marketplace C,RJ,receita,2024,1,2024-01
+2024-01-01 14:20:00,Vendas Online,344395,Site RJ,RJ,receita,2024,1,2024-01
+2024-02-01 02:20:00,Vendas Online,426774,Marketplace B,RJ,receita,2024,2,2024-02
+2024-02-01 14:18:00,Vendas Online,36470,Loja Física RJ,RJ,receita,2024,2,2024-02
+2024-06-01 02:34:00,Vendas Presencial,272525,Marketplace B,RJ,receita,2024,6,2024-06
+2024-07-01 16:52:00,Assinaturas,412637,Loja Física RJ,RJ,receita,2024,7,2024-07
+2024-09-01 13:21:00,Marketplace,481541,Site RJ,RJ,receita,2024,9,2024-09
+2024-12-01 23:02:00,Assinaturas,373738,Marketplace B,RJ,receita,2024,12,2024-12
+2024-01-02 07:56:00,Serviços,349427,Marketplace C,RJ,receita,2024,1,2024-01
+2024-08-02 15:13:00,Vendas Online,395935,Marketplace C,RJ,receita,2024,8,2024-08
+2024-09-02 11:46:00,Serviços,353467,Loja Física RJ,RJ,receita,2024,9,2024-09
+2024-02-03 16:55:00,Marketplace,472994,Loja Física RJ,RJ,receita,2024,2,2024-02
+2024-04-03 01:40:00,Marketplace,345893,Marketplace C,RJ,receita,2024,4,2024-04
+2024-05-03 03:41:00,Assinaturas,417458,Loja Física RJ,RJ,receita,2024,5,2024-05
+2024-07-03 21:45:00,Marketplace,281177,Site RJ,RJ,receita,2024,7,2024-07
+2024-08-03 08:38:00,Assinaturas,248045,Site RJ,RJ,receita,2024,8,2024-08
+2024-10-03 18:21:00,Vendas Online,471701,Site RJ,RJ,receita,2024,10,2024-10
+2024-11-03 14:14:00,Marketplace,260341,Marketplace C,RJ,receita,2024,11,2024-11
+2024-11-03 23:26:00,Vendas Presencial,377531,Marketplace B,RJ,receita,2024,11,2024-11
+2024-01-04 04:40:00,Vendas Presencial,262217,Marketplace B,RJ,receita,2024,1,2024-01
+2024-03-04 11:27:00,Vendas Online,29866,Marketplace B,RJ,receita,2024,3,2024-03
+2024-04-04 07:29:00,Vendas Online,376153,Site RJ,RJ,receita,2024,4,2024-04
+2024-04-04 23:17:00,Serviços,386446,Marketplace C,RJ,receita,2024,4,2024-04
+2024-06-04 03:43:00,Serviços,370509,Marketplace B,RJ,receita,2024,6,2024-06
+2024-07-04 23:47:00,Serviços,303041,Marketplace B,RJ,receita,2024,7,2024-07
+2024-11-04 05:16:00,Assinaturas,406005,Loja Física RJ,RJ,receita,2024,11,2024-11
+2024-01-05 09:15:00,Serviços,506113,Loja Física RJ,RJ,receita,2024,1,2024-01
+2024-01-05 15:14:00,Vendas Presencial,409864,Marketplace B,RJ,receita,2024,1,2024-01
+2024-04-05 16:45:00,Serviços,468897,Marketplace C,RJ,receita,2024,4,2024-04
+2024-04-05 19:14:00,Marketplace,565823,Marketplace B,RJ,receita,2024,4,2024-04
+2024-07-05 02:05:00,Serviços,510424,Loja Física RJ,RJ,receita,2024,7,2024-07
+2024-12-05 11:57:00,Vendas Presencial,580786,Marketplace C,RJ,receita,2024,12,2024-12
+2024-01-06 07:42:00,Marketplace,526384,Marketplace B,RJ,receita,2024,1,2024-01
+2024-02-06 12:13:00,Vendas Online,548674,Marketplace C,RJ,receita,2024,2,2024-02
+2024-02-06 21:55:00,Serviços,498735,Marketplace B,RJ,receita,2024,2,2024-02
+2024-03-06 22:13:00,Vendas Presencial,548643,Site RJ,RJ,receita,2024,3,2024-03
+2024-04-06 03:25:00,Vendas Presencial,403702,Site RJ,RJ,receita,2024,4,2024-04
+2024-04-06 14:11:00,Vendas Presencial,617286,Marketplace C,RJ,receita,2024,4,2024-04
+2024-05-06 04:38:00,Serviços,322737,Marketplace C,RJ,receita,2024,5,2024-05
+2024-06-06 17:20:00,Marketplace,475382,Loja Física RJ,RJ,receita,2024,6,2024-06
+2024-09-06 06:52:00,Assinaturas,588778,Marketplace C,RJ,receita,2024,9,2024-09
+2024-10-06 17:18:00,Serviços,324465,Marketplace C,RJ,receita,2024,10,2024-10
+2024-04-07 01:08:00,Assinaturas,375114,Loja Física RJ,RJ,receita,2024,4,2024-04
+2024-04-07 21:12:00,Marketplace,493741,Marketplace C,RJ,receita,2024,4,2024-04
+2024-06-07 04:39:00,Assinaturas,595329,Marketplace B,RJ,receita,2024,6,2024-06
+2024-06-07 17:35:00,Assinaturas,409503,Marketplace C,RJ,receita,2024,6,2024-06
+2024-07-07 16:17:00,Vendas Online,531207,Loja Física RJ,RJ,receita,2024,7,2024-07
+2024-09-07 14:27:00,Vendas Online,343463,Marketplace C,RJ,receita,2024,9,2024-09
+2024-11-07 05:03:00,Vendas Presencial,402159,Marketplace C,RJ,receita,2024,11,2024-11
+2024-08-08 12:27:00,Vendas Online,517602,Marketplace C,RJ,receita,2024,8,2024-08
+2024-09-08 06:09:00,Vendas Online,533921,Site RJ,RJ,receita,2024,9,2024-09
+2024-10-08 23:03:00,Vendas Presencial,49401,Marketplace C,RJ,receita,2024,10,2024-10
+2024-11-08 11:52:00,Assinaturas,321323,Marketplace B,RJ,receita,2024,11,2024-11
+2024-11-08 16:56:00,Assinaturas,374644,Marketplace B,RJ,receita,2024,11,2024-11
+2024-12-08 01:30:00,Vendas Presencial,409298,Site RJ,RJ,receita,2024,12,2024-12
+2024-01-09 18:57:00,Vendas Online,48302,Marketplace C,RJ,receita,2024,1,2024-01
+2024-01-09 21:17:00,Vendas Presencial,450595,Marketplace B,RJ,receita,2024,1,2024-01
+2024-03-09 12:43:00,Vendas Online,325842,Site RJ,RJ,receita,2024,3,2024-03
+2024-10-09 11:05:00,Marketplace,436507,Loja Física RJ,RJ,receita,2024,10,2024-10
+2024-11-09 11:41:00,Assinaturas,271799,Marketplace B,RJ,receita,2024,11,2024-11
+2024-12-09 09:09:00,Assinaturas,36950,Loja Física RJ,RJ,receita,2024,12,2024-12
+2024-12-09 13:05:00,Marketplace,253843,Marketplace B,RJ,receita,2024,12,2024-12
+2024-04-10 16:42:00,Serviços,374338,Site RJ,RJ,receita,2024,4,2024-04
+2024-05-10 21:08:00,Serviços,482895,Marketplace B,RJ,receita,2024,5,2024-05
+2024-08-10 20:48:00,Marketplace,45859,Marketplace B,RJ,receita,2024,8,2024-08
+2024-09-10 12:17:00,Marketplace,378413,Marketplace C,RJ,receita,2024,9,2024-09
+2024-10-10 04:20:00,Vendas Presencial,388023,Loja Física RJ,RJ,receita,2024,10,2024-10
+2024-01-11 06:38:00,Vendas Online,569713,Site RJ,RJ,receita,2024,1,2024-01
+2024-03-11 22:58:00,Vendas Online,419677,Site RJ,RJ,receita,2024,3,2024-03
+2024-05-11 09:09:00,Assinaturas,40280,Marketplace C,RJ,receita,2024,5,2024-05
+2024-05-11 17:59:00,Vendas Presencial,53144,Site RJ,RJ,receita,2024,5,2024-05
+2024-06-11 01:30:00,Vendas Presencial,496606,Marketplace B,RJ,receita,2024,6,2024-06
+2024-06-11 20:38:00,Vendas Online,624964,Site RJ,RJ,receita,2024,6,2024-06
+2024-07-11 01:24:00,Vendas Online,648607,Marketplace B,RJ,receita,2024,7,2024-07
+2024-09-11 02:33:00,Marketplace,675251,Loja Física RJ,RJ,receita,2024,9,2024-09
+2024-11-11 05:49:00,Serviços,500257,Site RJ,RJ,receita,2024,11,2024-11
+2024-02-12 00:30:00,Vendas Online,61440,Marketplace B,RJ,receita,2024,2,2024-02
+2024-02-12 05:57:00,Marketplace,487298,Site RJ,RJ,receita,2024,2,2024-02
+2024-02-12 18:05:00,Serviços,636553,Site RJ,RJ,receita,2024,2,2024-02
+2024-03-12 01:37:00,Vendas Online,523103,Marketplace B,RJ,receita,2024,3,2024-03
+2024-04-12 08:37:00,Serviços,652172,Site RJ,RJ,receita,2024,4,2024-04
+2024-05-12 17:27:00,Vendas Online,549013,Marketplace B,RJ,receita,2024,5,2024-05
+2024-07-12 07:29:00,Vendas Presencial,77590,Site RJ,RJ,receita,2024,7,2024-07
+2024-10-12 11:43:00,Marketplace,509493,Site RJ,RJ,receita,2024,10,2024-10
+2024-11-12 05:38:00,Serviços,590582,Loja Física RJ,RJ,receita,2024,11,2024-11
+2024-12-12 03:19:00,Assinaturas,747197,Loja Física RJ,RJ,receita,2024,12,2024-12
+2024-12-12 16:19:00,Assinaturas,561687,Loja Física RJ,RJ,receita,2024,12,2024-12
+2025-01-01 21:59:00,Marketplace,401544,Loja Física RJ,RJ,receita,2025,1,2025-01
+2025-02-01 14:12:00,Serviços,363058,Marketplace C,RJ,receita,2025,2,2025-02
+2025-03-01 16:23:00,Assinaturas,430416,Marketplace C,RJ,receita,2025,3,2025-03
+2025-04-01 19:51:00,Marketplace,40629,Marketplace B,RJ,receita,2025,4,2025-04
+2025-05-01 03:38:00,Serviços,245589,Site RJ,RJ,receita,2025,5,2025-05
+2025-05-01 10:10:00,Serviços,30080,Marketplace B,RJ,receita,2025,5,2025-05
+2025-07-01 05:12:00,Assinaturas,345117,Site RJ,RJ,receita,2025,7,2025-07
+2025-10-01 17:52:00,Marketplace,347526,Site RJ,RJ,receita,2025,10,2025-10
+2025-11-01 05:45:00,Vendas Presencial,403301,Site RJ,RJ,receita,2025,11,2025-11
+2025-12-01 03:06:00,Marketplace,244328,Marketplace C,RJ,receita,2025,12,2025-12
+2025-01-02 13:44:00,Marketplace,34007,Loja Física RJ,RJ,receita,2025,1,2025-01
+2025-02-02 15:44:00,Serviços,275247,Marketplace B,RJ,receita,2025,2,2025-02
+2025-03-02 08:50:00,Serviços,366085,Marketplace B,RJ,receita,2025,3,2025-03
+2025-03-02 10:59:00,Serviços,35859,Site RJ,RJ,receita,2025,3,2025-03
+2025-04-02 12:30:00,Vendas Presencial,297315,Marketplace B,RJ,receita,2025,4,2025-04
+2025-09-02 00:58:00,Assinaturas,366467,Site RJ,RJ,receita,2025,9,2025-09
+2025-09-02 20:37:00,Assinaturas,283355,Marketplace B,RJ,receita,2025,9,2025-09
+2025-11-02 00:30:00,Vendas Presencial,244396,Site RJ,RJ,receita,2025,11,2025-11
+2025-11-02 01:54:00,Marketplace,307277,Loja Física RJ,RJ,receita,2025,11,2025-11
+2025-05-03 02:03:00,Vendas Online,368779,Site RJ,RJ,receita,2025,5,2025-05
+2025-05-03 21:04:00,Assinaturas,416022,Marketplace C,RJ,receita,2025,5,2025-05
+2025-06-03 11:48:00,Marketplace,391288,Site RJ,RJ,receita,2025,6,2025-06
+2025-06-03 12:50:00,Marketplace,491856,Marketplace C,RJ,receita,2025,6,2025-06
+2025-07-03 03:19:00,Marketplace,375825,Site RJ,RJ,receita,2025,7,2025-07
+2025-10-03 05:01:00,Assinaturas,365875,Marketplace B,RJ,receita,2025,10,2025-10
+2025-12-03 23:46:00,Serviços,340257,Loja Física RJ,RJ,receita,2025,12,2025-12
+2025-02-04 03:42:00,Assinaturas,35513,Site RJ,RJ,receita,2025,2,2025-02
+2025-03-04 16:18:00,Serviços,486503,Marketplace C,RJ,receita,2025,3,2025-03
+2025-05-04 12:40:00,Assinaturas,466502,Loja Física RJ,RJ,receita,2025,5,2025-05
+2025-10-04 17:46:00,Serviços,595727,Marketplace B,RJ,receita,2025,10,2025-10
+2025-11-04 18:06:00,Vendas Online,549586,Marketplace C,RJ,receita,2025,11,2025-11
+2025-03-05 00:53:00,Vendas Online,471536,Loja Física RJ,RJ,receita,2025,3,2025-03
+2025-03-05 18:08:00,Serviços,353431,Loja Física RJ,RJ,receita,2025,3,2025-03
+2025-08-05 13:55:00,Vendas Presencial,554474,Marketplace B,RJ,receita,2025,8,2025-08
+2025-12-05 00:24:00,Vendas Presencial,309438,Site RJ,RJ,receita,2025,12,2025-12
+2025-01-06 08:23:00,Vendas Presencial,480357,Marketplace C,RJ,receita,2025,1,2025-01
+2025-01-06 19:17:00,Vendas Presencial,417386,Site RJ,RJ,receita,2025,1,2025-01
+2025-03-06 07:08:00,Vendas Online,31200,Marketplace C,RJ,receita,2025,3,2025-03
+2025-03-06 22:27:00,Vendas Online,409626,Marketplace B,RJ,receita,2025,3,2025-03
+2025-06-06 16:08:00,Serviços,373436,Site RJ,RJ,receita,2025,6,2025-06
+2025-08-06 13:28:00,Marketplace,313683,Site RJ,RJ,receita,2025,8,2025-08
+2025-10-06 02:02:00,Marketplace,418241,Marketplace B,RJ,receita,2025,10,2025-10
+2025-11-06 15:02:00,Vendas Presencial,384951,Loja Física RJ,RJ,receita,2025,11,2025-11
+2025-12-06 10:50:00,Serviços,368458,Marketplace C,RJ,receita,2025,12,2025-12
+2025-02-07 09:36:00,Assinaturas,419607,Loja Física RJ,RJ,receita,2025,2,2025-02
+2025-02-07 19:52:00,Vendas Online,346698,Loja Física RJ,RJ,receita,2025,2,2025-02
+2025-03-07 19:07:00,Assinaturas,304697,Site RJ,RJ,receita,2025,3,2025-03
+2025-04-07 03:24:00,Vendas Online,491853,Marketplace B,RJ,receita,2025,4,2025-04
+2025-04-07 14:04:00,Vendas Presencial,331025,Marketplace B,RJ,receita,2025,4,2025-04
+2025-06-07 03:55:00,Assinaturas,434363,Loja Física RJ,RJ,receita,2025,6,2025-06
+2025-06-07 07:40:00,Assinaturas,299916,Site RJ,RJ,receita,2025,6,2025-06
+2025-08-07 12:41:00,Serviços,575307,Marketplace C,RJ,receita,2025,8,2025-08
+2025-09-07 20:55:00,Serviços,307563,Marketplace B,RJ,receita,2025,9,2025-09
+2025-02-08 00:47:00,Marketplace,392494,Marketplace B,RJ,receita,2025,2,2025-02
+2025-02-08 01:17:00,Assinaturas,457226,Loja Física RJ,RJ,receita,2025,2,2025-02
+2025-03-08 11:37:00,Serviços,352889,Marketplace B,RJ,receita,2025,3,2025-03
+2025-04-08 09:21:00,Serviços,412217,Site RJ,RJ,receita,2025,4,2025-04
+2025-06-08 06:47:00,Serviços,47261,Marketplace C,RJ,receita,2025,6,2025-06
+2025-08-08 07:53:00,Marketplace,476734,Loja Física RJ,RJ,receita,2025,8,2025-08
+2025-10-08 01:31:00,Serviços,445044,Marketplace C,RJ,receita,2025,10,2025-10
+2025-02-09 21:49:00,Marketplace,513345,Marketplace B,RJ,receita,2025,2,2025-02
+2025-04-09 03:39:00,Serviços,397037,Marketplace B,RJ,receita,2025,4,2025-04
+2025-04-09 07:13:00,Assinaturas,549853,Site RJ,RJ,receita,2025,4,2025-04
+2025-09-09 00:50:00,Assinaturas,422603,Loja Física RJ,RJ,receita,2025,9,2025-09
+2025-09-09 17:27:00,Serviços,535046,Marketplace B,RJ,receita,2025,9,2025-09
+2025-10-09 16:24:00,Marketplace,513697,Site RJ,RJ,receita,2025,10,2025-10
+2025-11-09 05:15:00,Marketplace,33262,Marketplace C,RJ,receita,2025,11,2025-11
+2025-11-09 10:37:00,Marketplace,504363,Site RJ,RJ,receita,2025,11,2025-11
+2024-03-01 15:37:00,Vendas Online,531096,Loja Física SP,SP,receita,2024,3,2024-03
+2024-04-01 23:03:00,Serviços,53931,Marketplace A,SP,receita,2024,4,2024-04
+2024-05-01 06:59:00,Assinaturas,690582,Marketplace A,SP,receita,2024,5,2024-05
+2024-06-01 00:31:00,Vendas Online,499987,Site SP,SP,receita,2024,6,2024-06
+2024-06-01 05:42:00,Vendas Online,599248,Site SP,SP,receita,2024,6,2024-06
+2024-07-01 03:50:00,Assinaturas,627647,Loja Física SP,SP,receita,2024,7,2024-07
+2024-09-01 04:07:00,Assinaturas,477262,Loja Física SP,SP,receita,2024,9,2024-09
+2024-09-01 06:21:00,Vendas Online,631195,Site SP,SP,receita,2024,9,2024-09
+2024-11-01 19:51:00,Assinaturas,580646,Site SP,SP,receita,2024,11,2024-11
+2024-02-02 19:41:00,Serviços,468225,Marketplace A,SP,receita,2024,2,2024-02
+2024-05-02 00:47:00,Serviços,451169,Marketplace C,SP,receita,2024,5,2024-05
+2024-06-02 23:57:00,Assinaturas,435719,Marketplace A,SP,receita,2024,6,2024-06
+2024-07-02 05:53:00,Marketplace,748988,Loja Física SP,SP,receita,2024,7,2024-07
+2024-10-02 14:55:00,Vendas Online,767505,Marketplace A,SP,receita,2024,10,2024-10
+2024-10-02 15:55:00,Marketplace,750256,Site SP,SP,receita,2024,10,2024-10
+2024-01-03 03:47:00,Vendas Online,522912,Loja Física SP,SP,receita,2024,1,2024-01
+2024-02-03 01:11:00,Marketplace,372224,Marketplace A,SP,receita,2024,2,2024-02
+2024-03-03 11:12:00,Vendas Presencial,39907,Loja Física SP,SP,receita,2024,3,2024-03
+2024-04-03 07:53:00,Assinaturas,445108,Marketplace C,SP,receita,2024,4,2024-04
+2024-04-03 08:31:00,Vendas Presencial,391172,Marketplace A,SP,receita,2024,4,2024-04
+2024-05-03 09:39:00,Vendas Online,453553,Site SP,SP,receita,2024,5,2024-05
+2024-10-03 21:31:00,Serviços,442389,Marketplace C,SP,receita,2024,10,2024-10
+2024-01-04 20:57:00,Vendas Online,607561,Site SP,SP,receita,2024,1,2024-01
+2024-04-04 05:15:00,Vendas Presencial,472656,Loja Física SP,SP,receita,2024,4,2024-04
+2024-06-04 21:37:00,Marketplace,39037,Marketplace C,SP,receita,2024,6,2024-06
+2024-07-04 05:58:00,Marketplace,411271,Loja Física SP,SP,receita,2024,7,2024-07
+2024-09-04 14:26:00,Serviços,369368,Site SP,SP,receita,2024,9,2024-09
+2024-10-04 02:59:00,Vendas Presencial,626025,Marketplace C,SP,receita,2024,10,2024-10
+2024-10-04 20:44:00,Vendas Online,641634,Marketplace A,SP,receita,2024,10,2024-10
+2024-12-04 13:38:00,Serviços,52629,Marketplace C,SP,receita,2024,12,2024-12
+2024-01-05 06:10:00,Assinaturas,37469,Marketplace C,SP,receita,2024,1,2024-01
+2024-02-05 16:21:00,Vendas Presencial,590328,Marketplace A,SP,receita,2024,2,2024-02
+2024-04-05 23:42:00,Vendas Presencial,514753,Marketplace A,SP,receita,2024,4,2024-04
+2024-05-05 04:43:00,Marketplace,333364,Marketplace A,SP,receita,2024,5,2024-05
+2024-09-05 05:15:00,Assinaturas,480675,Site SP,SP,receita,2024,9,2024-09
+2024-10-05 14:27:00,Assinaturas,530467,Marketplace C,SP,receita,2024,10,2024-10
+2024-11-05 05:13:00,Vendas Online,322511,Marketplace C,SP,receita,2024,11,2024-11
+2024-11-05 18:46:00,Assinaturas,472981,Marketplace C,SP,receita,2024,11,2024-11
+2024-12-05 08:37:00,Serviços,530795,Site SP,SP,receita,2024,12,2024-12
+2024-12-05 21:06:00,Marketplace,308133,Marketplace A,SP,receita,2024,12,2024-12
+2024-01-06 14:09:00,Vendas Online,504808,Site SP,SP,receita,2024,1,2024-01
+2024-02-06 12:48:00,Vendas Presencial,543724,Site SP,SP,receita,2024,2,2024-02
+2024-03-06 10:20:00,Vendas Presencial,733364,Loja Física SP,SP,receita,2024,3,2024-03
+2024-04-06 01:48:00,Vendas Online,571285,Loja Física SP,SP,receita,2024,4,2024-04
+2024-07-06 02:32:00,Marketplace,576316,Marketplace C,SP,receita,2024,7,2024-07
+2024-08-06 09:46:00,Serviços,730374,Site SP,SP,receita,2024,8,2024-08
+2024-08-06 23:37:00,Serviços,750894,Marketplace A,SP,receita,2024,8,2024-08
+2024-10-06 18:47:00,Assinaturas,591327,Marketplace C,SP,receita,2024,10,2024-10
+2024-12-06 09:18:00,Serviços,727471,Marketplace A,SP,receita,2024,12,2024-12
+2024-01-07 00:43:00,Assinaturas,570453,Loja Física SP,SP,receita,2024,1,2024-01
+2024-02-07 00:52:00,Serviços,387563,Marketplace C,SP,receita,2024,2,2024-02
+2024-02-07 05:47:00,Serviços,370526,Site SP,SP,receita,2024,2,2024-02
+2024-03-07 19:40:00,Vendas Presencial,424933,Marketplace A,SP,receita,2024,3,2024-03
+2024-06-07 22:00:00,Assinaturas,648527,Marketplace C,SP,receita,2024,6,2024-06
+2024-08-07 17:27:00,Serviços,564951,Loja Física SP,SP,receita,2024,8,2024-08
+2024-10-07 02:25:00,Vendas Online,565298,Marketplace A,SP,receita,2024,10,2024-10
+2024-11-07 06:29:00,Marketplace,600755,Site SP,SP,receita,2024,11,2024-11
+2024-01-08 21:08:00,Vendas Online,898713,Marketplace C,SP,receita,2024,1,2024-01
+2024-02-08 00:12:00,Marketplace,732389,Marketplace A,SP,receita,2024,2,2024-02
+2024-03-08 11:01:00,Vendas Online,77589,Marketplace A,SP,receita,2024,3,2024-03
+2024-06-08 06:01:00,Marketplace,722614,Site SP,SP,receita,2024,6,2024-06
+2024-06-08 16:24:00,Serviços,563233,Marketplace C,SP,receita,2024,6,2024-06
+2024-07-08 23:05:00,Assinaturas,559914,Site SP,SP,receita,2024,7,2024-07
+2024-08-08 08:46:00,Marketplace,609413,Marketplace A,SP,receita,2024,8,2024-08
+2024-10-08 14:12:00,Serviços,907346,Marketplace C,SP,receita,2024,10,2024-10
+2024-11-08 19:27:00,Vendas Presencial,819111,Site SP,SP,receita,2024,11,2024-11
+2024-01-09 00:21:00,Vendas Presencial,428547,Site SP,SP,receita,2024,1,2024-01
+2024-02-09 00:16:00,Vendas Presencial,526372,Marketplace C,SP,receita,2024,2,2024-02
+2024-02-09 07:56:00,Vendas Presencial,449047,Marketplace C,SP,receita,2024,2,2024-02
+2024-02-09 12:49:00,Vendas Presencial,363937,Marketplace C,SP,receita,2024,2,2024-02
+2024-03-09 17:42:00,Assinaturas,496044,Marketplace A,SP,receita,2024,3,2024-03
+2024-05-09 14:22:00,Vendas Presencial,584283,Site SP,SP,receita,2024,5,2024-05
+2024-06-09 02:42:00,Vendas Online,384138,Marketplace C,SP,receita,2024,6,2024-06
+2024-11-09 23:25:00,Vendas Presencial,522887,Loja Física SP,SP,receita,2024,11,2024-11
+2024-12-09 02:48:00,Serviços,396063,Marketplace C,SP,receita,2024,12,2024-12
+2024-01-10 05:52:00,Vendas Online,545599,Site SP,SP,receita,2024,1,2024-01
+2024-02-10 23:11:00,Vendas Presencial,454591,Marketplace C,SP,receita,2024,2,2024-02
+2024-03-10 22:26:00,Assinaturas,521928,Marketplace C,SP,receita,2024,3,2024-03
+2024-04-10 02:41:00,Assinaturas,616786,Loja Física SP,SP,receita,2024,4,2024-04
+2024-09-10 23:13:00,Assinaturas,430502,Marketplace C,SP,receita,2024,9,2024-09
+2024-01-11 18:36:00,Assinaturas,407186,Marketplace C,SP,receita,2024,1,2024-01
+2024-02-11 03:15:00,Assinaturas,652225,Marketplace C,SP,receita,2024,2,2024-02
+2024-04-11 02:07:00,Serviços,671755,Marketplace A,SP,receita,2024,4,2024-04
+2024-04-11 04:20:00,Serviços,404906,Site SP,SP,receita,2024,4,2024-04
+2024-07-11 23:12:00,Vendas Online,679502,Marketplace C,SP,receita,2024,7,2024-07
+2024-10-11 22:59:00,Serviços,635867,Loja Física SP,SP,receita,2024,10,2024-10
+2024-12-11 12:25:00,Serviços,371926,Marketplace C,SP,receita,2024,12,2024-12
+2024-12-11 15:11:00,Vendas Online,675542,Marketplace C,SP,receita,2024,12,2024-12
+2024-01-12 23:40:00,Assinaturas,571333,Marketplace A,SP,receita,2024,1,2024-01
+2024-03-12 16:32:00,Vendas Presencial,638401,Loja Física SP,SP,receita,2024,3,2024-03
+2024-04-12 06:18:00,Vendas Presencial,64291,Loja Física SP,SP,receita,2024,4,2024-04
+2024-04-12 15:00:00,Marketplace,596676,Marketplace A,SP,receita,2024,4,2024-04
+2024-08-12 05:04:00,Vendas Presencial,555614,Marketplace C,SP,receita,2024,8,2024-08
+2024-10-12 09:30:00,Marketplace,625317,Marketplace A,SP,receita,2024,10,2024-10
+2024-12-12 00:06:00,Assinaturas,569064,Marketplace A,SP,receita,2024,12,2024-12
+2024-12-12 00:39:00,Marketplace,57256,Marketplace C,SP,receita,2024,12,2024-12
+2024-12-12 03:00:00,Vendas Presencial,40716,Loja Física SP,SP,receita,2024,12,2024-12
+2024-12-12 03:21:00,Vendas Presencial,528913,Site SP,SP,receita,2024,12,2024-12
+2024-12-12 23:27:00,Marketplace,525996,Marketplace A,SP,receita,2024,12,2024-12
+2025-04-01 23:33:00,Vendas Online,600527,Site SP,SP,receita,2025,4,2025-04
+2025-05-01 02:27:00,Assinaturas,606398,Loja Física SP,SP,receita,2025,5,2025-05
+2025-05-01 07:49:00,Marketplace,487195,Marketplace A,SP,receita,2025,5,2025-05
+2025-05-01 15:05:00,Vendas Presencial,728284,Loja Física SP,SP,receita,2025,5,2025-05
+2025-05-01 15:48:00,Assinaturas,464933,Marketplace A,SP,receita,2025,5,2025-05
+2025-06-01 05:12:00,Assinaturas,731783,Marketplace A,SP,receita,2025,6,2025-06
+2025-08-01 23:17:00,Marketplace,603077,Site SP,SP,receita,2025,8,2025-08
+2025-10-01 10:03:00,Vendas Online,475161,Marketplace C,SP,receita,2025,10,2025-10
+2025-10-01 10:30:00,Vendas Presencial,41696,Site SP,SP,receita,2025,10,2025-10
+2025-02-02 10:05:00,Vendas Online,335512,Marketplace C,SP,receita,2025,2,2025-02
+2025-02-02 22:49:00,Assinaturas,369323,Marketplace A,SP,receita,2025,2,2025-02
+2025-03-02 02:11:00,Assinaturas,377075,Marketplace C,SP,receita,2025,3,2025-03
+2025-03-02 20:05:00,Vendas Presencial,461777,Marketplace A,SP,receita,2025,3,2025-03
+2025-04-02 00:09:00,Marketplace,306851,Site SP,SP,receita,2025,4,2025-04
+2025-04-02 18:31:00,Marketplace,471916,Marketplace C,SP,receita,2025,4,2025-04
+2025-06-02 02:17:00,Marketplace,505942,Marketplace C,SP,receita,2025,6,2025-06
+2025-07-02 19:38:00,Vendas Presencial,444028,Loja Física SP,SP,receita,2025,7,2025-07
+2025-11-02 13:57:00,Serviços,344126,Site SP,SP,receita,2025,11,2025-11
+2025-12-02 16:54:00,Marketplace,365567,Marketplace C,SP,receita,2025,12,2025-12
+2025-01-03 19:45:00,Vendas Online,525187,Loja Física SP,SP,receita,2025,1,2025-01
+2025-01-03 23:46:00,Assinaturas,452757,Marketplace C,SP,receita,2025,1,2025-01
+2025-02-03 00:01:00,Marketplace,333575,Marketplace C,SP,receita,2025,2,2025-02
+2025-04-03 22:51:00,Serviços,536901,Site SP,SP,receita,2025,4,2025-04
+2025-05-03 20:24:00,Vendas Presencial,306773,Loja Física SP,SP,receita,2025,5,2025-05
+2025-06-03 07:41:00,Vendas Presencial,491231,Marketplace C,SP,receita,2025,6,2025-06
+2025-07-03 17:53:00,Assinaturas,384205,Marketplace C,SP,receita,2025,7,2025-07
+2025-07-03 19:41:00,Vendas Online,427084,Loja Física SP,SP,receita,2025,7,2025-07
+2025-09-03 05:05:00,Assinaturas,348917,Marketplace C,SP,receita,2025,9,2025-09
+2025-11-03 05:36:00,Vendas Presencial,489097,Loja Física SP,SP,receita,2025,11,2025-11
+2025-01-04 14:11:00,Vendas Online,406395,Loja Física SP,SP,receita,2025,1,2025-01
+2025-02-04 14:17:00,Vendas Online,626163,Site SP,SP,receita,2025,2,2025-02
+2025-03-04 08:27:00,Marketplace,453597,Site SP,SP,receita,2025,3,2025-03
+2025-03-04 15:03:00,Vendas Online,396766,Marketplace A,SP,receita,2025,3,2025-03
+2025-05-04 12:32:00,Serviços,665046,Marketplace C,SP,receita,2025,5,2025-05
+2025-05-04 14:56:00,Vendas Online,418031,Marketplace A,SP,receita,2025,5,2025-05
+2025-07-04 18:48:00,Serviços,383992,Marketplace C,SP,receita,2025,7,2025-07
+2025-10-04 06:25:00,Serviços,702174,Marketplace C,SP,receita,2025,10,2025-10
+2025-02-05 08:53:00,Vendas Online,403071,Marketplace C,SP,receita,2025,2,2025-02
+2025-02-05 12:08:00,Vendas Online,663755,Loja Física SP,SP,receita,2025,2,2025-02
+2025-03-05 04:39:00,Marketplace,415145,Marketplace A,SP,receita,2025,3,2025-03
+2025-05-05 07:57:00,Vendas Presencial,424423,Marketplace C,SP,receita,2025,5,2025-05
+2025-05-05 19:56:00,Serviços,681866,Site SP,SP,receita,2025,5,2025-05
+2025-08-05 06:06:00,Vendas Online,516995,Loja Física SP,SP,receita,2025,8,2025-08
+2025-02-06 10:22:00,Vendas Presencial,784581,Marketplace C,SP,receita,2025,2,2025-02
+2025-02-06 12:49:00,Vendas Presencial,492542,Loja Física SP,SP,receita,2025,2,2025-02
+2025-03-06 01:08:00,Vendas Presencial,720999,Marketplace C,SP,receita,2025,3,2025-03
+2025-03-06 08:34:00,Assinaturas,612772,Marketplace C,SP,receita,2025,3,2025-03
+2025-03-06 18:00:00,Assinaturas,745376,Site SP,SP,receita,2025,3,2025-03
+2025-04-06 01:31:00,Vendas Presencial,814373,Marketplace C,SP,receita,2025,4,2025-04
+2025-04-06 19:57:00,Marketplace,434644,Marketplace A,SP,receita,2025,4,2025-04
+2025-05-06 19:25:00,Vendas Online,435849,Site SP,SP,receita,2025,5,2025-05
+2025-11-06 13:58:00,Vendas Presencial,49407,Marketplace A,SP,receita,2025,11,2025-11
+2025-11-06 22:34:00,Vendas Online,660547,Site SP,SP,receita,2025,11,2025-11
+2025-12-06 13:45:00,Assinaturas,752861,Marketplace C,SP,receita,2025,12,2025-12
+2025-01-07 22:10:00,Vendas Presencial,339065,Loja Física SP,SP,receita,2025,1,2025-01
+2025-03-07 11:35:00,Vendas Online,498723,Marketplace C,SP,receita,2025,3,2025-03
+2025-05-07 00:37:00,Marketplace,398244,Loja Física SP,SP,receita,2025,5,2025-05
+2025-06-07 03:26:00,Serviços,524348,Loja Física SP,SP,receita,2025,6,2025-06
+2025-08-07 18:52:00,Vendas Presencial,59229,Marketplace A,SP,receita,2025,8,2025-08
+2025-01-08 07:40:00,Vendas Presencial,708537,Site SP,SP,receita,2025,1,2025-01
+2025-01-08 23:53:00,Serviços,449602,Marketplace A,SP,receita,2025,1,2025-01
+2025-02-08 16:13:00,Serviços,651487,Marketplace A,SP,receita,2025,2,2025-02
+2025-03-08 16:46:00,Assinaturas,641328,Site SP,SP,receita,2025,3,2025-03
+2025-04-08 23:37:00,Assinaturas,613065,Marketplace A,SP,receita,2025,4,2025-04
+2025-05-08 23:56:00,Vendas Online,78367,Site SP,SP,receita,2025,5,2025-05
+2025-06-08 17:25:00,Vendas Presencial,416322,Marketplace C,SP,receita,2025,6,2025-06
+2025-07-08 03:16:00,Serviços,54913,Loja Física SP,SP,receita,2025,7,2025-07
+2025-07-08 17:46:00,Vendas Online,48627,Site SP,SP,receita,2025,7,2025-07
+2025-09-08 23:07:00,Assinaturas,442077,Loja Física SP,SP,receita,2025,9,2025-09
+2025-04-09 02:11:00,Vendas Online,354395,Marketplace A,SP,receita,2025,4,2025-04
+2025-04-09 11:58:00,Serviços,549031,Site SP,SP,receita,2025,4,2025-04
+2025-06-09 14:02:00,Serviços,615893,Marketplace A,SP,receita,2025,6,2025-06
+2025-07-09 16:09:00,Marketplace,415501,Site SP,SP,receita,2025,7,2025-07
+2025-09-09 17:22:00,Marketplace,508213,Loja Física SP,SP,receita,2025,9,2025-09
+2025-11-09 18:40:00,Vendas Presencial,461802,Site SP,SP,receita,2025,11,2025-11
+2025-11-09 21:54:00,Marketplace,704093,Marketplace A,SP,receita,2025,11,2025-11
+2025-12-09 00:39:00,Vendas Presencial,588549,Marketplace A,SP,receita,2025,12,2025-12
